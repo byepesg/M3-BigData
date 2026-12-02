@@ -1,0 +1,25 @@
+# ============================================================
+# Cambios frente al cassandra.yaml por defecto de Cassandra 5.0 (CF-07 a CF-10)
+# Se copian sobre el cassandra.yaml del equipo:
+#   macOS (Homebrew): $(brew --prefix)/etc/cassandra/cassandra.yaml
+#   Linux (apt):      /etc/cassandra/cassandra.yaml
+# ============================================================
+cluster_name: 'dos-conteos'
+listen_address: 127.0.0.1
+rpc_address: 127.0.0.1           # CQL solo en localhost
+
+# RNF-07: usuarios con permisos (por defecto AllowAll*)
+authenticator: PasswordAuthenticator
+authorizer: CassandraAuthorizer
+role_manager: CassandraRoleManager
+
+# Lecturas y escrituras: valores por defecto pensados para SSD
+concurrent_reads: 32
+concurrent_writes: 32
+
+# Tiempo de espera de lectura más holgado para la prueba con 50 usuarios
+read_request_timeout: 5000ms
+
+# Memoria (archivo aparte: cassandra-env.sh). Definir AMBAS variables juntas:
+#   MAX_HEAP_SIZE="3G"
+#   HEAP_NEWSIZE="600M"
