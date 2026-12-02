@@ -43,3 +43,29 @@ typing_extensions==4.16.0
 tzdata==2026.6
 virtualenv==21.15.13
 wcwidth==0.9.5
+
+# --- Procesamiento y almacenamiento ---
+pyspark==3.5.8          # fijado por spark-cassandra-connector 3.5.1
+pyarrow>=15
+duckdb>=1.1
+pandas>=2.2,<3          # PySpark 3.5 es anterior a pandas 3; evita sorpresas en toPandas()
+
+# --- Bases NoSQL ---
+pymongo>=4.8
+cassandra-driver>=3.29
+
+# --- Dashboard ---
+streamlit>=1.40
+
+# --- Notebook y utilidades ---
+ipykernel
+pyyaml
+psutil
+
+# --- Diagramas (entrega 1) ---
+diagrams==0.25.1
+graphviz==0.20.3
+
+# --- Calidad ---
+pre-commit
+pytest
