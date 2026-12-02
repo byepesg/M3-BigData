@@ -1,5 +1,5 @@
 # ============================================================
-# Streamlit (CF-15). Copiar a observatorio/.streamlit/config.toml
+# Streamlit (CF-15). Copiar a .streamlit/config.toml en la raíz del repositorio
 # ============================================================
 [server]
 headless = true
