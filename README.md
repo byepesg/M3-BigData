@@ -125,66 +125,92 @@ M3-BigData/
 │   ├── processed/       # Datos curados y resultados de análisis (capa gold)
 │   └── external/        # Datos de apoyo (p. ej. geo/)
 ├── docs/
+│   ├── manual_tecnico_y_usuario.md  # Manual técnico y de usuario
 │   ├── architecture/    # Documentación de arquitectura
 │   ├── data_dictionary/ # Diccionario de datos
 │   └── entregas/        # Documentos de cada entrega
 ├── notebooks/
 │   ├── Entrega01/       # Entrega 1: entendimiento del negocio y arquitectura
-│   └── drafts/          # Borradores de trabajo
-├── observatorio/        # Dashboard en Streamlit
+│   └── Entrega02/       # Entrega 2: tecnologías, instalación y configuración
+│       ├── conf/        # Configuración como código (Spark, Cassandra, MongoDB, Streamlit)
+│       ├── scripts/     # instalar_macos.sh, instalar_wsl2.sh, preparar_mongodb.py
+│       └── img/         # Diagramas de la entrega
+├── observatorio/        # Dashboard en Streamlit (esqueleto; se implementa en las entregas 3 a 5)
 │   ├── app.py           # Punto de entrada del dashboard
-│   ├── pages/           # Una página por entrega o pieza
+│   ├── pages/           # Una página por entrega
 │   ├── services/        # Servicios de consulta a MongoDB y Cassandra
 │   └── assets/          # Recursos estáticos
 ├── results/
 │   ├── figures/         # Gráficos generados
 │   ├── metrics/         # Métricas y mediciones de rendimiento
 │   └── tables/          # Tablas de resultados
-├── scripts/             # Scripts de descarga, ETL y carga
-├── requirements.txt     # Dependencias de Python
-└── .python-version      # Versión de Python del proyecto (pyenv)
+├── scripts/             # Scripts de descarga, ETL y carga (entregas 3 a 5)
+├── requirements.txt     # Dependencias directas de Python
+├── requirements.lock    # Versiones exactas probadas (pip freeze, Python 3.11)
+├── .env.example         # Plantilla de variables de entorno (copiar a .env)
+└── .python-version      # Versión de Python del proyecto (3.11)
 ```
 
 ---
 
 ## Instalación
 
-### Requisitos previos
+La guía completa (requisitos, configuración, problemas frecuentes) está en el [manual técnico y de usuario](docs/manual_tecnico_y_usuario.md) y en la sección de instalación del notebook de la [Entrega 2](notebooks/Entrega02/).
 
-| Herramienta | Versión | Instalación en macOS |
+### Versiones del proyecto
+
+| Herramienta | Versión | Motivo |
 |---|---|---|
-| Python | 3.12.11 (pyenv) | `pyenv install 3.12.11` |
-| Java (para Spark) | 17 | `brew install openjdk@17` |
-| Graphviz (diagramas) | — | `brew install graphviz` |
-| MongoDB Community | 7 o superior | `brew tap mongodb/brew && brew install mongodb-community` |
-| Apache Cassandra | 4 o superior | `brew install cassandra` |
+| Python | 3.11 | Rango soportado por PySpark 3.5 |
+| Java (OpenJDK) | 17 | Compatible con Spark 3.5 y Cassandra 5.0 |
+| Apache Spark (PySpark) | 3.5.8 | El conector de Cassandra 3.5.1 solo soporta Spark 3.5 |
+| MongoDB Community | 8.0 | |
+| Apache Cassandra | 5.0.x | |
+| Graphviz | — | Diagramas de los notebooks |
 
-En Linux, las mismas herramientas se instalan con el gestor de paquetes de la distribución (por ejemplo, `sudo apt install graphviz openjdk-17-jdk`).
+**Windows:** todo se instala y se ejecuta dentro de **WSL2 (Ubuntu)**, porque Cassandra no corre en Windows nativo. El repositorio se clona en el sistema de archivos de Linux (`~/M3-BigData`), no en `/mnt/c`.
 
-### Entorno de Python
+### Instalación automática
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/byepesg/M3-BigData.git
 cd M3-BigData
 
-pyenv local 3.12.11
-python -m venv .venv
-source .venv/bin/activate
+# macOS (Homebrew)
+bash notebooks/Entrega02/scripts/instalar_macos.sh
 
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-
-python -m ipykernel install --user --name m3-bigdata --display-name "Python (M3 BigData)"
+# Windows con WSL2 (Ubuntu)
+bash notebooks/Entrega02/scripts/instalar_wsl2.sh
 ```
 
-En VS Code o Jupyter, seleccione el kernel **Python (M3 BigData)**.
+Los *scripts* instalan Java 17, Python 3.11, Graphviz, MongoDB 8.0 y Cassandra 5.0, crean el entorno `.venv`, instalan `requirements.txt` y registran el *kernel* **M3-BigData (Python 3.11)**.
+
+Después: cerrar y abrir VS Code, elegir **Select Kernel → M3-BigData (Python 3.11)** y ejecutar las celdas de verificación del notebook de la Entrega 2.
+
+### Variables de entorno
+
+```bash
+cp .env.example .env      # y reemplazar las contraseñas <...>
+set -a; source .env; set +a
+```
+
+El archivo `.env` no se sube a Git.
 
 ### Servicios de bases de datos
 
 ```bash
-brew services start mongodb-community
-brew services start cassandra
+# Cassandra
+brew services start cassandra            # macOS
+sudo service cassandra start             # Ubuntu / WSL2
+
+# MongoDB (igual en los dos sistemas), con la configuración del proyecto
+cd notebooks/Entrega02
+mkdir -p data/mongodb                    # mongod no crea la carpeta de datos
+mongod --config conf/mongodb/mongod.conf --fork
+cd ../..
 ```
+
+Con 16 GB de RAM no conviene tener todo encendido a la vez; el manual explica qué servicio encender en cada fase.
 
 ---
 
@@ -193,16 +219,18 @@ brew services start cassandra
 ### Notebooks
 
 1. Active el entorno virtual: `source .venv/bin/activate`.
-2. Abra el notebook de la entrega correspondiente en `notebooks/`.
-3. Ejecute primero la celda de **configuración de diagramas** y luego el resto en orden.
+2. Abra el notebook de la entrega correspondiente en `notebooks/` con el *kernel* **M3-BigData (Python 3.11)**.
+3. Los notebooks se entregan ya ejecutados; para regenerar los diagramas, ejecute las celdas en orden.
 
 ### Dashboard
 
 ```bash
+mkdir -p .streamlit
+cp notebooks/Entrega02/conf/streamlit/config.toml .streamlit/config.toml
 streamlit run observatorio/app.py
 ```
 
-El dashboard se abre en `http://localhost:8501`.
+El dashboard se abre en `http://localhost:8501`. En la Entrega 2 los archivos de `observatorio/` son un esqueleto vacío; el dashboard se implementa en las entregas 3 a 5.
 
 ---
 
@@ -220,6 +248,7 @@ El proyecto dura **4 semanas**, del jueves 19 de noviembre al miércoles 16 de d
 | Entrega | Contenido | Estado |
 |---|---|---|
 | [Entrega 1](notebooks/Entrega01/) | Entendimiento del negocio, alcance, plan, arquitectura y requisitos | ✅ Entregada |
+| [Entrega 2](notebooks/Entrega02/) | Selección y justificación de tecnologías, instalación, requisitos del sistema, configuración y rendimiento | ✅ Entregada |
 | Entregas siguientes | Datos, análisis, dashboard e informe final | ⏳ En curso |
 
 ---
@@ -254,5 +283,5 @@ El proyecto dura **4 semanas**, del jueves 19 de noviembre al miércoles 16 de d
 ## Créditos y fuentes
 
 - **Datos:** Registraduría Nacional del Estado Civil y DANE. Información pública reutilizada conforme a la Ley 1712 de 2014 (transparencia y acceso a la información pública).
-- **Asistencia de IA:** el equipo usó Claude (Anthropic) como apoyo en la estructuración y redacción de la propuesta y en el diseño de la arquitectura. Las decisiones, los análisis y la validación del contenido son responsabilidad del equipo.
+- **Asistencia de IA:** el equipo usó Claude (Anthropic) como apoyo en la estructuración y redacción de la propuesta, en el diseño de la arquitectura y en la documentación de la instalación y configuración. Las decisiones, los análisis y la validación del contenido son responsabilidad del equipo.
 

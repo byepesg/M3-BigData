@@ -1,22 +1,38 @@
+# Entorno de Python
 .venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Sistema operativo
 .DS_Store
+
+# Secretos (la plantilla .env.example sí se versiona)
 .env
 
+# Configuración local de Streamlit (se copia desde notebooks/Entrega02/conf/streamlit/)
+.streamlit/
+
+# Datos: solo se versiona la estructura de carpetas
 data/raw/*
 !data/raw/congreso_2026/
 data/raw/congreso_2026/*
 !data/raw/congreso_2026/.gitkeep
 data/interim/*
 !data/interim/.gitkeep
-.venv/
-notebooks/drafts/arquitectura
+data/processed/*
+!data/processed/.gitkeep
+data/external/geo/*
+!data/external/geo/.gitkeep
+
+# Datos y log de MongoDB (dbPath relativo de conf/mongodb/mongod.conf)
+notebooks/Entrega02/data/
 
 # Archivos generados por la librería diagrams
+notebooks/drafts/arquitectura
 notebooks/**/arquitectura
 notebooks/**/arquitectura.png
 
 # Borradores locales de notebooks
 notebooks/**/*Draft.ipynb
+notebooks/**/*OLD.ipynb
