@@ -68,6 +68,7 @@ pyzmq==27.3.0
 referencing==0.37.0
 requests==2.34.2
 rpds-py==2026.9.1
+scipy==1.17.1
 stack-data==0.6.3
 starlette==1.10.0
 streamlit==1.68.0

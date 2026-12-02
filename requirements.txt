@@ -1,8 +1,18 @@
+# ============================================================
+# Dependencias directas del proyecto (Python 3.11)
+# Las versiones exactas de todas las dependencias quedan en requirements.lock
+# (se genera con:  pip freeze > requirements.lock)
+# ============================================================
+
 # --- Procesamiento y almacenamiento ---
 pyspark==3.5.8          # fijado por spark-cassandra-connector 3.5.1
 pyarrow>=15
 duckdb>=1.1
 pandas>=2.2,<3          # PySpark 3.5 es anterior a pandas 3; evita sorpresas en toPandas()
+numpy>=1.26
+
+# --- Estadística (H1 y H2) ---
+scipy>=1.13             # page_trend_test (Page) y bootstrap
 
 # --- Bases NoSQL ---
 pymongo>=4.8
@@ -16,7 +26,7 @@ ipykernel
 pyyaml
 psutil
 
-# --- Diagramas (entrega 1) ---
+# --- Diagramas de la documentación ---
 diagrams==0.25.1
 graphviz==0.20.3
 
