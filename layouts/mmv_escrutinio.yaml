@@ -1,0 +1,18 @@
+nombre: mmv_escrutinio
+descripcion: 'Escrutinio mesa a mesa: CSV separado por '';'', sin encabezado'
+fuente: Estructuras Basicas (1808).pdf, Registraduría Nacional del Estado Civil
+codificacion: US-ASCII
+separador: ;
+columnas:
+- fijo
+- dep
+- mun
+- zona
+- puesto
+- mesa
+- comuna
+- corp
+- circ
+- partido
+- candidato
+- votos

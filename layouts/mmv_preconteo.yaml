@@ -1,0 +1,27 @@
+nombre: mmv_preconteo
+descripcion: Preconteo mesa a mesa (MMV_9999), 38 caracteres por línea
+fuente: Estructuras Basicas (1808).pdf, Registraduría Nacional del Estado Civil
+codificacion: US-ASCII
+campos:
+- campo: dep
+  longitud: 2
+- campo: mun
+  longitud: 3
+- campo: zona
+  longitud: 2
+- campo: puesto
+  longitud: 2
+- campo: mesa
+  longitud: 6
+- campo: jal
+  longitud: 2
+- campo: comunicado
+  longitud: 4
+- campo: circ
+  longitud: 1
+- campo: partido
+  longitud: 5
+- campo: candidato
+  longitud: 3
+- campo: votos
+  longitud: 8

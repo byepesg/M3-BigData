@@ -1,0 +1,95 @@
+# Correspondencias Registraduría -> DANE que no se resuelven por nombre.
+# Complete 'divipola_dane' (5 dígitos) y vuelva a ejecutar la celda.
+01-031:
+  divipola_dane: null
+  nombre_registraduria: ANTIOQUIA (ANTIOQUIA)
+01-058:
+  divipola_dane: null
+  nombre_registraduria: BOLIVAR (ANTIOQUIA)
+01-168:
+  divipola_dane: null
+  nombre_registraduria: PUERTO NARE-LA MAGDALENA (ANTIOQUIA)
+01-223:
+  divipola_dane: null
+  nombre_registraduria: SAN ANDRES (ANTIOQUIA)
+01-235:
+  divipola_dane: null
+  nombre_registraduria: SAN PEDRO (ANTIOQUIA)
+01-244:
+  divipola_dane: null
+  nombre_registraduria: SAN VICENTE (ANTIOQUIA)
+01-300:
+  divipola_dane: null
+  nombre_registraduria: YONDO-CASABE (ANTIOQUIA)
+05-001:
+  divipola_dane: null
+  nombre_registraduria: CARTAGENA (BOLIVAR)
+05-043:
+  divipola_dane: null
+  nombre_registraduria: MOMPOS (BOLIVAR)
+07-112:
+  divipola_dane: null
+  nombre_registraduria: GUICAN (BOYACA)
+11-043:
+  divipola_dane: null
+  nombre_registraduria: LOPEZ (MICAY) (CAUCA)
+11-061:
+  divipola_dane: null
+  nombre_registraduria: PIENDAMO (CAUCA)
+11-085:
+  divipola_dane: null
+  nombre_registraduria: SOTARA (PAISPAMBA) (CAUCA)
+13-034:
+  divipola_dane: null
+  nombre_registraduria: PURISIMA (CORDOBA)
+15-304:
+  divipola_dane: null
+  nombre_registraduria: UBATE (CUNDINAMARCA)
+17-016:
+  divipola_dane: null
+  nombre_registraduria: EL CARMEN (CHOCO)
+17-060:
+  divipola_dane: null
+  nombre_registraduria: UNION PANAMERICANA (LAS ANIMAS (CHOCO)
+23-034:
+  divipola_dane: null
+  nombre_registraduria: CUASPUD (CARLOSAMA) (NARIÑO)
+23-043:
+  divipola_dane: null
+  nombre_registraduria: EL TABLON (NARIÑO)
+23-139:
+  divipola_dane: null
+  nombre_registraduria: TUMACO (NARIÑO)
+25-001:
+  divipola_dane: null
+  nombre_registraduria: CUCUTA (NORTE DE SAN)
+27-071:
+  divipola_dane: null
+  nombre_registraduria: EL CARMEN (SANTANDER)
+28-260:
+  divipola_dane: null
+  nombre_registraduria: SINCE (SUCRE)
+28-300:
+  divipola_dane: null
+  nombre_registraduria: TOLU (SUCRE)
+28-320:
+  divipola_dane: null
+  nombre_registraduria: TOLUVIEJO (SUCRE)
+29-076:
+  divipola_dane: null
+  nombre_registraduria: MARIQUITA (TOLIMA)
+31-001:
+  divipola_dane: null
+  nombre_registraduria: CALI (VALLE)
+31-022:
+  divipola_dane: null
+  nombre_registraduria: BUGA (VALLE)
+52-060:
+  divipola_dane: null
+  nombre_registraduria: SAN MARTIN DE LOS LLANOS (META)
+68-010:
+  divipola_dane: null
+  nombre_registraduria: MORICHAL (PAPUNAGUA) (VAUPES)
+68-013:
+  divipola_dane: null
+  nombre_registraduria: BUENOS AIRES (PACOA) (VAUPES)

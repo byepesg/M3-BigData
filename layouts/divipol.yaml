@@ -1,0 +1,31 @@
+nombre: divipol
+descripcion: Puestos de votación (DIVIPOL)
+fuente: Estructuras Basicas (1808).pdf, Registraduría Nacional del Estado Civil
+codificacion: ISO-8859-1
+campos:
+- campo: dep
+  longitud: 2
+- campo: mun
+  longitud: 3
+- campo: zona
+  longitud: 2
+- campo: puesto
+  longitud: 2
+- campo: nombre_dep
+  longitud: 12
+- campo: nombre_mun
+  longitud: 30
+- campo: nombre_puesto
+  longitud: 40
+- campo: indicador
+  longitud: 1
+- campo: potencial_h
+  longitud: 8
+- campo: potencial_m
+  longitud: 8
+- campo: mesas
+  longitud: 6
+- campo: comuna
+  longitud: 2
+- campo: nombre_comuna
+  longitud: 30

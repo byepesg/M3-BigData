@@ -1,0 +1,9 @@
+nombre: corporacion
+descripcion: Corporaciones
+fuente: Estructuras Basicas (1808).pdf, Registraduría Nacional del Estado Civil
+codificacion: ISO-8859-1
+campos:
+- campo: corp
+  longitud: 3
+- campo: nombre_corp
+  longitud: 200
