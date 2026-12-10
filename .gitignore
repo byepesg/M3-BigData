@@ -36,3 +36,4 @@ notebooks/**/arquitectura.png
 # Borradores locales de notebooks
 notebooks/**/*Draft.ipynb
 notebooks/**/*OLD.ipynb
+data/tmp/
