@@ -1,7 +1,7 @@
 fecha,pieza,entrega,operacion,motor,fuente,nucleos,repeticion,segundos
-2026-12-09T21:56:15+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,bronze (CSV / ancho fijo),4,1,0.581
-2026-12-09T21:56:16+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,bronze (CSV / ancho fijo),4,2,0.492
-2026-12-09T21:56:16+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,bronze (CSV / ancho fijo),4,3,0.628
-2026-12-09T21:56:17+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,silver (Parquet),4,1,0.259
-2026-12-09T21:56:17+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,silver (Parquet),4,2,0.17
-2026-12-09T21:56:17+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,silver (Parquet),4,3,0.167
+2026-12-10T00:34:29+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,bronze (CSV / ancho fijo),4,1,58.888
+2026-12-10T00:35:28+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,bronze (CSV / ancho fijo),4,2,59.243
+2026-12-10T00:36:27+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,bronze (CSV / ancho fijo),4,3,59.175
+2026-12-10T00:36:45+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,silver (Parquet),4,1,17.61
+2026-12-10T00:37:02+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,silver (Parquet),4,2,16.818
+2026-12-10T00:37:19+00:00,Pieza 1,E3,votos por departamento y opción (escrutinio),spark,silver (Parquet),4,3,16.811
