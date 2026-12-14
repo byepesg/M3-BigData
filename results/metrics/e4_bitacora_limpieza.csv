@@ -1,0 +1,14 @@
+paso,problema,criterio,tratamiento,filas_afectadas,votos_afectados
+1,Votos o llaves no convertibles,"Votos nulos o negativos, llave incompleta (regla de la E3)",Se mantienen en cuarentena; no se imputan,0,0
+2,Registros fuera del alcance,Corporación o circunscripción fuera del dominio de cada corporación,Se excluyen con su motivo,0,0
+3,Llaves con formato inválido,Expresión regular por código; mesa ≥ 1,Se excluyen: no se pueden cruzar,0,0
+4,Duplicados,Misma llave completa,No hay: nada que hacer,0,0
+5,Partido distinto entre conteos para el mismo candidato,Par del preconteo sin pareja en el escrutinio y candidato con un solo partido en cada conteo,Se usa el código del escrutinio; el original queda en partido_original,0,0
+6,Opciones especiales y retirados,Códigos 996/997/998/000; votos en preconteo y 0 en todo el escrutinio,"Se clasifican (tipo_opcion, es_voto_valido); los retirados se conservan marcados",0,27448
+7,Código DANE faltante,Municipio sin pareja en la correspondencia Registraduría → DANE,Se completa solo con el YAML de excepciones revisado; los demás quedan nulos y marcados,19041822,12513936
+9,Mesa en un solo conteo,Votos en un conteo y ausencia total en el otro,No se rellena; se marca (apta_p2 = falso),1134,241397
+9,Puesto o mesa sin referencia en el DIVIPOL,Puesto ausente del DIVIPOL de su elección o mesa > mesas del puesto,Se marca en la tabla mesas,0,0
+10,Participación inconsistente con el potencial,Votos del puesto > potencial; potencial 0 o ausente con votos,Se marcan (atipico_regla) y se excluyen de P1; los votos no se borran,290,54389
+10,Participación extrema,"Participación fuera de [Q1 − 3·IQR, Q3 + 3·IQR] por grupo, sin consulados",Solo se marcan (atipico_extremo),0,0
+11,Puestos no comparables entre elecciones,Criterios 1 a 5 (Entrega 3 + marcas de esta sección),Se marcan (apto_p1); P1 usa solo los aptos,4444,0
+12,Cambio atípico entre conteos,"Magnitud del cambio de la mesa > Q3 + 1,5·IQR de las mesas que cambian, por corporación",Solo se marcan (cambio_atipico): son el objeto de P2,18180,0
