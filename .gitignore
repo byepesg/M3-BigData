@@ -38,3 +38,7 @@ notebooks/**/*Draft.ipynb
 notebooks/**/*OLD.ipynb
 data/tmp/
 .env.local
+
+# Bases y temporales locales: no se suben
+data/mongodb/
+notebooks/*/data/
