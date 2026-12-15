@@ -37,3 +37,4 @@ notebooks/**/arquitectura.png
 notebooks/**/*Draft.ipynb
 notebooks/**/*OLD.ipynb
 data/tmp/
+.env.local
