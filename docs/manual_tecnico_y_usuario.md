@@ -26,6 +26,8 @@
 |---|---|---|
 | 1 · Entendimiento del negocio | `notebooks/Entrega01/M3U2_fase_1_Entendimiento_del_negocio-Entrega1.ipynb` | Problema, beneficiarios, preguntas P1–P3, hipótesis H1–H3, objetivos OE1–OE7, plan, arquitectura (ADR-01 a ADR-08), requisitos RF/RNF, restricciones y escalabilidad |
 | 2 · Definición e implementación de las tecnologías | `notebooks/Entrega02/M3U3_fase_2_Tecnologias.ipynb` | Selección y justificación de tecnologías, proceso de instalación con *scripts*, problemas encontrados, requisitos del sistema, configuración, rendimiento y diagramas (versiones, despliegue, puertos, ruta de selección) |
+| 3 · Entendimiento de los datos | `notebooks/Entrega03/M3U4_fase_3_Entendimiento_de_los_datos.ipynb` | Exploración y descripción de los datos; ingesta a *bronze* con SHA-256, correspondencia Registraduría → DANE y carga a *silver* con Spark |
+| 4 · Preparación de los datos | `notebooks/Entrega04/M3U5_fase_4_Preparacion_de_los_datos.ipynb` | Calidad de los datos (1.1), limpieza en 13 pasos con conciliación (2.1–2.2), *gold* por puesto, carga en MongoDB y Cassandra y primera medición de latencia (2.3) |
 
 **Para abrirlos:** VS Code (con la extensión Jupyter), JupyterLab o Jupyter Notebook. Conviene abrir el notebook **desde su carpeta**, con la estructura del repositorio intacta: algunas imágenes se cargan con rutas relativas, como `img/arquitectura_tecnologias.png`.
 
@@ -166,7 +168,7 @@ El detalle de cada paso está en el notebook de la entrega 2, sección 2.
 
 ### 3.3. Variables de entorno (`.env`)
 
-Las contraseñas no se guardan en el repositorio. Cada integrante crea un archivo `.env` en la raíz, que **no se sube a Git** (debe estar en `.gitignore`):
+Las contraseñas no se guardan en el repositorio. Cada integrante tiene un archivo `.env` en la raíz, que **no se sube a Git** (está en `.gitignore`). Lo más fácil es dejar que lo creen `preparar_bases.sh` o `preparar_bases_wsl2.sh` (sección 3.4), con contraseñas aleatorias. A mano, se copia `.env.example` y se completa:
 
 ```bash
 # Cassandra
@@ -189,6 +191,17 @@ Para cargarlas en la terminal: `set -a; source .env; set +a`.
 
 ### 3.4. Preparar las bases de datos (una sola vez)
 
+**Forma rápida (recomendada).** Desde la raíz del repositorio, con el `.venv` activado:
+
+```bash
+bash preparar_bases.sh          # macOS
+bash preparar_bases_wsl2.sh     # Windows, dentro de WSL2
+```
+
+El *script* instala MongoDB y Cassandra si faltan, aplica `cassandra-overrides.yaml`, crea el *keyspace*, los usuarios y las seis tablas, crea los usuarios de MongoDB **antes** de activar su autenticación y genera `.env`. Si en macOS falla la instalación de MongoDB, ejecute `brew trust mongodb/brew` y luego `bash preparar_mongodb_local.sh`.
+
+**Forma manual** (lo mismo, paso a paso). Desde la Entrega 4, la configuración que se usa es la de `conf/` en la raíz del repositorio (`notebooks/Entrega02/conf/` es la copia histórica de esa entrega).
+
 **Cassandra**
 
 1. Copiar las líneas de `conf/cassandra/cassandra-overrides.yaml` sobre el `cassandra.yaml` del equipo:
@@ -200,11 +213,11 @@ Para cargarlas en la terminal: `set -a; source .env; set +a`.
    - Ubuntu o WSL2: `sudo service cassandra start`
 4. Reemplazar las contraseñas `cambiar-…` de `esquema.cql` y ejecutarlo:
    ```bash
-   cqlsh -u cassandra -p cassandra -f notebooks/Entrega02/conf/cassandra/esquema.cql
+   cqlsh -u cassandra -p cassandra -f conf/cassandra/esquema.cql
    ```
 5. Cambiar la contraseña del superusuario `cassandra`.
 
-**MongoDB** (desde `notebooks/Entrega02/`)
+**MongoDB** (desde la raíz del repositorio)
 
 1. Encender MongoDB **sin** autenticación (la primera vez, crear la carpeta de datos, porque `mongod` no la crea):
    ```bash
@@ -303,7 +316,7 @@ Las versiones no se eligieron por separado. El conector de Cassandra solo tiene 
 
 ### 4.3. Archivos de configuración
 
-Están en `notebooks/Entrega02/conf/` porque los escribe el notebook de la entrega 2 con `%%writefile`, que usa rutas relativas a la carpeta del notebook. Cuando exista el código del *pipeline*, la carpeta pasará a la raíz del repositorio.
+Desde la Entrega 4 están en `conf/`, en la raíz del repositorio: es la carpeta que usan el notebook de la Entrega 4 (`from conf.spark_session import crear_sesion`) y los *scripts* `preparar_bases*.sh`. `notebooks/Entrega02/conf/` es la copia que escribió el notebook de la Entrega 2 con `%%writefile`; la única diferencia es que en la raíz `mongod.conf` ya tiene la autenticación activa.
 
 | Archivo | Qué configura | Valores principales |
 |---|---|---|
@@ -364,7 +377,7 @@ Si se comprime la carpeta tal como está en el disco, el zip incluye cosas que *
 | `.venv/` | Entorno virtual de un equipo; no sirve en otro computador | Cientos de MB (PySpark solo ocupa ~300 MB) |
 | `.git/` | Historial interno de Git | Variable |
 | `data/raw/` y demás datos | Datos de la Registraduría; se descargan con el *pipeline* | Hasta ~10 GB |
-| `notebooks/Entrega02/data/mongodb/` | Archivos internos de MongoDB | Variable |
+| `data/mongodb/` (y `notebooks/Entrega02/data/mongodb/`) | Archivos internos de MongoDB | Variable |
 | `__pycache__/`, `.DS_Store`, `.ipynb_checkpoints/` | Archivos temporales del sistema y de Python | Pequeños, pero ensucian la entrega |
 | `.env` | **Contraseñas** | — |
 
@@ -395,6 +408,8 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 notebooks/Entrega02/data/
+data/mongodb/
+notebooks/*/data/
 ```
 
 **Carpetas vacías:** Git no guarda carpetas vacías, así que `results/`, `docs/architecture/`, `scripts/` y similares no aparecerán en el zip. Para que el profesor vea la estructura completa, se puede crear un archivo vacío `.gitkeep` en cada una:
