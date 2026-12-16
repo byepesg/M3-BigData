@@ -16,6 +16,8 @@ Proyecto aplicado del módulo de Big Data (M3) — Universidad Nacional de Colom
 - [Estructura del repositorio](#estructura-del-repositorio)
 - [Instalación](#instalación)
 - [Uso](#uso)
+- [Paso a paso en Windows](#paso-a-paso-en-windows)
+- [Estado del proyecto](#estado-del-proyecto)
 - [Entregas y cronograma](#entregas-y-cronograma)
 - [Alcance y consideraciones](#alcance-y-consideraciones)
 - [Equipo](#equipo)
@@ -59,7 +61,7 @@ Los resultados de P2 sirven además como control de calidad para P1: si las corr
 
 **Unidad de análisis: el puesto de votación.** Solo el 63,4 % de los puestos conserva el mismo número de mesas entre elecciones, mientras que el 99,8 % conserva el mismo nombre. Por eso la mesa no garantiza el mismo electorado y el puesto sí. Para P1 solo se usan puestos con electorado estable: cambio de potencial menor al 5 %, con corridas adicionales al 2 % y al 10 %.
 
-> Los datos crudos no se versionan en el repositorio por su tamaño. La carpeta `data/raw/` se llena con los scripts de descarga (ver [Uso](#uso)).
+> Los datos crudos no se versionan en el repositorio por su tamaño. La carpeta `data/raw/` se llena al ejecutar el notebook de la Entrega 3, que descarga los paquetes oficiales y verifica su SHA-256 (ver [Uso](#uso)).
 
 ---
 
@@ -119,36 +121,39 @@ El proyecto se divide en **tres piezas**, como bloques de lego. Cada pieza va de
 
 ```
 M3-BigData/
-├── data/
-│   ├── raw/             # Archivos originales descargados (capa bronze, no versionados)
-│   ├── interim/         # Datos intermedios del ETL (capa silver)
-│   ├── processed/       # Datos curados y resultados de análisis (capa gold)
-│   └── external/        # Datos de apoyo (p. ej. geo/)
+├── conf/                    # Configuración como código que usan la Entrega 4 y los scripts
+│   ├── spark_session.py     #   sesión de Spark con los conectores de MongoDB y Cassandra
+│   ├── cassandra/           #   esquema.cql (keyspace, usuarios, 6 tablas) y cassandra-overrides.yaml
+│   ├── mongodb/             #   mongod.conf (autenticación activa)
+│   └── streamlit/           #   config.toml
+├── data/                    # No se versiona (solo la estructura de carpetas)
+│   ├── raw/                 #   bronze: archivos originales de la Registraduría y del DANE
+│   ├── interim/             #   silver (resultados_mesa) y tablas limpias de la Entrega 4
+│   ├── processed/           #   gold: resultados por puesto, correcciones, afinidad y desvíos
+│   ├── mongodb/             #   archivos internos de MongoDB
+│   └── external/            #   datos de apoyo (p. ej. geo/)
 ├── docs/
-│   ├── manual_tecnico_y_usuario.md  # Manual técnico y de usuario
-│   ├── architecture/    # Documentación de arquitectura
-│   ├── data_dictionary/ # Diccionario de datos
-│   └── entregas/        # Documentos de cada entrega
+│   └── manual_tecnico_y_usuario.md
+├── layouts/                 # Diseños de los archivos de ancho fijo y excepciones Registraduría → DANE
 ├── notebooks/
-│   ├── Entrega01/       # Entrega 1: entendimiento del negocio y arquitectura
-│   └── Entrega02/       # Entrega 2: tecnologías, instalación y configuración
-│       ├── conf/        # Configuración como código (Spark, Cassandra, MongoDB, Streamlit)
-│       ├── scripts/     # instalar_macos.sh, instalar_wsl2.sh, preparar_mongodb.py
-│       └── img/         # Diagramas de la entrega
-├── observatorio/        # Dashboard en Streamlit (esqueleto; se implementa en las entregas 3 a 5)
-│   ├── app.py           # Punto de entrada del dashboard
-│   ├── pages/           # Una página por entrega
-│   ├── services/        # Servicios de consulta a MongoDB y Cassandra
-│   └── assets/          # Recursos estáticos
-├── results/
-│   ├── figures/         # Gráficos generados
-│   ├── metrics/         # Métricas y mediciones de rendimiento
-│   └── tables/          # Tablas de resultados
-├── scripts/             # Scripts de descarga, ETL y carga (entregas 3 a 5)
-├── requirements.txt     # Dependencias directas de Python
-├── requirements.lock    # Versiones exactas probadas (pip freeze, Python 3.11)
-├── .env.example         # Plantilla de variables de entorno (copiar a .env)
-└── .python-version      # Versión de Python del proyecto (3.11)
+│   ├── Entrega01/           # Entendimiento del negocio, arquitectura y requisitos
+│   ├── Entrega02/           # Tecnologías, instalación y configuración
+│   │   ├── conf/            #   copia histórica de la configuración (la vigente está en conf/)
+│   │   └── scripts/         #   instalar_macos.sh, instalar_wsl2.sh, preparar_mongodb.py
+│   ├── Entrega03/           # Entendimiento de los datos; ingesta a bronze y carga a silver
+│   └── Entrega04/           # Calidad, limpieza, gold y carga en MongoDB y Cassandra
+├── observatorio/            # Dashboard en Streamlit (esqueleto; pendiente)
+├── benchmarks/              # Latencias medidas (formato del conector 3)
+├── results/metrics/         # Tiempos de carga y bitácora de la limpieza
+├── scripts/                 # preparar_mongodb.py (usuarios e índices)
+├── preparar_bases.sh        # Instala y prepara MongoDB y Cassandra en macOS
+├── preparar_bases_wsl2.sh   # Lo mismo en Windows (WSL2 / Ubuntu)
+├── preparar_mongodb_local.sh# Solo MongoDB en macOS (si falla la parte de MongoDB del anterior)
+├── consultas_bases.py       # Consultas Q1–Q3 de referencia a MongoDB y Cassandra
+├── requirements.txt         # Dependencias directas de Python
+├── requirements.lock        # Versiones exactas probadas (pip freeze, Python 3.11)
+├── .env.example             # Plantilla de variables de entorno (el .env real no se versiona)
+└── .python-version          # Versión de Python del proyecto (3.11)
 ```
 
 ---
@@ -187,50 +192,98 @@ Los *scripts* instalan Java 17, Python 3.11, Graphviz, MongoDB 8.0 y Cassandra 5
 
 Después: cerrar y abrir VS Code, elegir **Select Kernel → M3-BigData (Python 3.11)** y ejecutar las celdas de verificación del notebook de la Entrega 2.
 
-### Variables de entorno
+### Bases de datos y variables de entorno (una sola vez)
 
 ```bash
-cp .env.example .env      # y reemplazar las contraseñas <...>
-set -a; source .env; set +a
+source .venv/bin/activate
+bash preparar_bases.sh          # macOS
+bash preparar_bases_wsl2.sh     # Windows, dentro de WSL2
 ```
 
-El archivo `.env` no se sube a Git.
+El *script* instala MongoDB y Cassandra si faltan, activa la autenticación de las dos, crea los usuarios (`cargador` escribe, `lector` solo lee), el *keyspace* `elecciones` con sus seis tablas y el archivo **`.env`** con contraseñas aleatorias. `.env` no se sube a Git; para ver una contraseña: `grep MONGO .env`.
 
-### Servicios de bases de datos
+En macOS, si Homebrew rechaza la fórmula de MongoDB por venir de un *tap* externo, ejecute `brew trust mongodb/brew` y luego `bash preparar_mongodb_local.sh`.
+
+### Encender las bases en cada sesión
+
+Desde la raíz del repositorio:
 
 ```bash
-# Cassandra
-brew services start cassandra            # macOS
-sudo service cassandra start             # Ubuntu / WSL2
-
-# MongoDB (igual en los dos sistemas), con la configuración del proyecto
-cd notebooks/Entrega02
-mkdir -p data/mongodb                    # mongod no crea la carpeta de datos
-mongod --config conf/mongodb/mongod.conf --fork
-cd ../..
+brew services start cassandra            # macOS (queda como servicio y arranca sola al iniciar sesión)
+sudo service cassandra start             # WSL2 (hay que repetirlo después de reiniciar Windows)
+mongod --config conf/mongodb/mongod.conf --fork      # los dos sistemas
 ```
 
-Con 16 GB de RAM no conviene tener todo encendido a la vez; el manual explica qué servicio encender en cada fase.
+Para apagarlas: `brew services stop cassandra` o `sudo service cassandra stop`, y `pkill -x mongod`. Con 16 GB de RAM no conviene tener todo encendido a la vez; el [manual](docs/manual_tecnico_y_usuario.md) explica qué encender en cada fase.
 
 ---
 
 ## Uso
 
-### Notebooks
+### Ver los resultados (sin instalar nada)
 
-1. Active el entorno virtual: `source .venv/bin/activate`.
-2. Abra el notebook de la entrega correspondiente en `notebooks/` con el *kernel* **M3-BigData (Python 3.11)**.
-3. Los notebooks se entregan ya ejecutados; para regenerar los diagramas, ejecute las celdas en orden.
+Los notebooks se guardan **ya ejecutados**, con todas sus tablas y cifras. Para revisar una entrega basta con abrirlo en VS Code o en GitHub.
+
+### Reproducir el *pipeline* completo
+
+Con el entorno instalado, el *kernel* **M3-BigData (Python 3.11)** y las bases encendidas:
+
+| Orden | Notebook | Qué hace | Tiempo aprox. |
+|---|---|---|---|
+| 1 | `notebooks/Entrega03/M3U4_fase_3_Entendimiento_de_los_datos.ipynb` | Descarga a *bronze* (SHA-256), correspondencia DANE y carga a *silver* con Spark | 20–30 min |
+| 2 | `notebooks/Entrega04/M3U5_fase_4_Preparacion_de_los_datos.ipynb` | Limpieza (pasos 1–13), *gold* (14–16), carga en MongoDB y Cassandra (17–18) y latencia (19) | ~30 min |
+
+En el notebook de la Entrega 4: **Restart** del *kernel*, ir a la celda `# Contraseñas y parámetros de .env` (inicio de la sección 2.2) y elegir **Run Below**. La sección 1.1 (DuckDB) es independiente y no hace falta para lo demás.
+
+**Retomar sin repetir la limpieza.** Si el *kernel* se reinicia, basta con ejecutar las cuatro celdas de configuración de la sección 2.2 y luego **Run Below** desde la celda `if "limpios" not in globals():` del inicio de la sección 2.3: lee de `data/interim/` lo que ya quedó escrito.
+
+**Parámetros** (en `.env`): `SPARK_MEMORIA` (6g con las bases apagadas, 4g con ellas encendidas) y `CASSANDRA_DEPTOS_MESA` (departamentos que se cargan en las tablas de mesa del Senado; vacío = todo el país).
+
+### Consultar las bases
+
+```bash
+set -a; source .env; set +a
+python consultas_bases.py                       # Q1, Q2 y Q3 en MongoDB y Cassandra
+python consultas_bases.py --medir 200           # además mide la latencia -> benchmarks/consultas_bases.csv
+mongosh "mongodb://lector:$MONGO_LECTOR_PASSWORD@127.0.0.1:27017/elecciones"
+cqlsh -u lector -p "$CASSANDRA_LECTOR_PASSWORD" -k elecciones
+```
+
+En Cassandra solo se puede filtrar por la llave de cada tabla (`conf/cassandra/esquema.cql`): cada tabla responde una consulta concreta.
 
 ### Dashboard
 
 ```bash
 mkdir -p .streamlit
-cp notebooks/Entrega02/conf/streamlit/config.toml .streamlit/config.toml
+cp conf/streamlit/config.toml .streamlit/config.toml
 streamlit run observatorio/app.py
 ```
 
-El dashboard se abre en `http://localhost:8501`. En la Entrega 2 los archivos de `observatorio/` son un esqueleto vacío; el dashboard se implementa en las entregas 3 a 5.
+Se abre en `http://localhost:8501`. **Pendiente:** los archivos de `observatorio/` todavía son un esqueleto vacío.
+
+---
+
+## Paso a paso en Windows
+
+Todo se hace **dentro de WSL2 (Ubuntu)**; Cassandra no corre en Windows nativo.
+
+1. **WSL2** (una vez): en PowerShell como administrador, `wsl --install -d Ubuntu-24.04` y reiniciar. Crear `C:\Users\<usuario>\.wslconfig` con `[wsl2]` y `memory=12GB`, y ejecutar `wsl --shutdown`.
+2. **VS Code:** instalar la extensión **WSL** y abrir la carpeta del repositorio desde Ubuntu (`code .` dentro de WSL).
+3. **Clonar en Linux, no en `C:\`** (en `/mnt/c` todo es varias veces más lento):
+   ```bash
+   cd ~ && git clone https://github.com/byepesg/M3-BigData.git && cd M3-BigData
+   ```
+4. **Instalar el entorno:** `bash notebooks/Entrega02/scripts/instalar_wsl2.sh` y luego `source .venv/bin/activate`.
+5. **Preparar las bases:** `bash preparar_bases_wsl2.sh` (pide la contraseña de Ubuntu para `sudo`).
+6. **Generar los datos:** ejecutar los notebooks de las Entregas 3 y 4, en ese orden (ver [Uso](#uso)).
+7. **Probar:** `python consultas_bases.py`.
+
+**Cada vez que se reinicia Windows:**
+
+```bash
+cd ~/M3-BigData && source .venv/bin/activate
+sudo service cassandra start; mongod --config conf/mongodb/mongod.conf --fork
+```
 
 ---
 
@@ -249,7 +302,27 @@ El proyecto dura **4 semanas**, del jueves 19 de noviembre al miércoles 16 de d
 |---|---|---|
 | [Entrega 1](notebooks/Entrega01/) | Entendimiento del negocio, alcance, plan, arquitectura y requisitos | ✅ Entregada |
 | [Entrega 2](notebooks/Entrega02/) | Selección y justificación de tecnologías, instalación, requisitos del sistema, configuración y rendimiento | ✅ Entregada |
-| Entregas siguientes | Datos, análisis, dashboard e informe final | ⏳ En curso |
+| [Entrega 3](notebooks/Entrega03/) | Entendimiento de los datos; ingesta a *bronze* (SHA-256), correspondencia DANE y carga a *silver* | ✅ Entregada |
+| [Entrega 4](notebooks/Entrega04/) | Calidad y limpieza de los datos (13 pasos con conciliación), *gold* por puesto y carga en MongoDB y Cassandra | ✅ Lista |
+| Entregas siguientes | Pruebas de H1 y H2, estudio de P3, dashboard e informe final | ⏳ En curso |
+
+---
+
+## Estado del proyecto
+
+| Componente | Estado | Dónde |
+|---|---|---|
+| Ingesta, *bronze* y *silver* | ✅ | Entrega 3 |
+| Limpieza y conciliación | ✅ 193 772 539 registros, sin pérdidas | Entrega 4, pasos 1–13 |
+| *Gold*: resultados por puesto, correcciones (P2), afinidad y desvíos (P1) | ✅ | Entrega 4, pasos 14–16 |
+| MongoDB: un documento por puesto, con índices | ✅ 14 439 documentos | Entrega 4, paso 17 |
+| Cassandra: seis tablas de consulta | 🟡 Tablas de mesa del Senado cargadas solo para algunos departamentos | Entrega 4, paso 18 |
+| Latencia (RNF-01, RNF-02) | 🟡 MongoDB cumple; en Cassandra, Q3 cumple y Q1 está por repetir con calentamiento | Entrega 4, paso 19 |
+| Códigos DANE de 31 municipios | 🟡 Pendientes en `layouts/correspondencia_dane_excepciones.yaml` | Entrega 4, paso 7 |
+| Prueba de H1 (P1, Pieza 3) | ⏳ | `data/processed/afinidad_lista_candidato`, `desvios_puesto` |
+| Prueba de H2 (P2, Pieza 2) | ⏳ | `data/processed/correcciones_puesto` |
+| Estudio de P3 (Pieza 1): Q1–Q3 en Spark, DuckDB, MongoDB y Cassandra | ⏳ | `benchmarks/` |
+| Dashboard en Streamlit (Datos, Puestos, Territorio) | ⏳ | `observatorio/` |
 
 ---
 
@@ -283,5 +356,5 @@ El proyecto dura **4 semanas**, del jueves 19 de noviembre al miércoles 16 de d
 ## Créditos y fuentes
 
 - **Datos:** Registraduría Nacional del Estado Civil y DANE. Información pública reutilizada conforme a la Ley 1712 de 2014 (transparencia y acceso a la información pública).
-- **Asistencia de IA:** el equipo usó Claude (Anthropic) como apoyo en la estructuración y redacción de la propuesta, en el diseño de la arquitectura y en la documentación de la instalación y configuración. Las decisiones, los análisis y la validación del contenido son responsabilidad del equipo.
+- **Asistencia de IA:** el equipo usó Claude (Anthropic) como apoyo en la estructuración y redacción de la propuesta, en el diseño de la arquitectura, en la documentación de la instalación y configuración, y en la escritura de código de la preparación de los datos y de la carga en MongoDB y Cassandra (Entrega 4). Las decisiones, los análisis y la validación del contenido son responsabilidad del equipo.
 

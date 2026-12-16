@@ -37,25 +37,32 @@ command -v mongod >/dev/null || { echo "No se encuentra mongod después de insta
 mongod --version | head -n 1
 cassandra -v
 
-echo; echo "== 3. Contraseñas en .env.local (fuera de Git)"
-if [ ! -f .env.local ]; then
+echo; echo "== 3. Contraseñas en .env (fuera de Git)"
+[ -f .env ] || { [ -f .env.local ] && mv .env.local .env && echo "Se renombró .env.local -> .env"; }
+if [ ! -f .env ]; then
   gen() { openssl rand -hex 12; }
-  cat > .env.local <<FIN
-MONGO_ADMIN_PASSWORD=$(gen)
-MONGO_CARGADOR_PASSWORD=$(gen)
-MONGO_LECTOR_PASSWORD=$(gen)
+  CARGADOR_MONGO=$(gen)
+  cat > .env <<FIN
+# Generado por preparar_bases. No se sube a Git (.gitignore).
+CASSANDRA_HOST=127.0.0.1
 CASSANDRA_USER=cargador
 CASSANDRA_PASSWORD=$(gen)
 CASSANDRA_LECTOR_PASSWORD=$(gen)
+MONGO_ADMIN_PASSWORD=$(gen)
+MONGO_CARGADOR_PASSWORD=$CARGADOR_MONGO
+MONGO_LECTOR_PASSWORD=$(gen)
+MONGO_URI_CARGA=mongodb://cargador:$CARGADOR_MONGO@127.0.0.1:27017/elecciones
+DATA_DIR=data
+SPARK_NUCLEOS=4
 SPARK_MEMORIA=4g
 CASSANDRA_DEPTOS_MESA=01,16
 FIN
-  echo "Creado .env.local con contraseñas aleatorias"
+  echo "Creado .env con contraseñas aleatorias"
 else
-  echo ".env.local ya existe: se reutiliza"
+  echo ".env ya existe: se reutiliza"
 fi
-grep -qx ".env.local" .gitignore 2>/dev/null || echo ".env.local" >> .gitignore
-set -a; source .env.local; set +a
+grep -qx ".env" .gitignore 2>/dev/null || echo ".env" >> .gitignore
+set -a; source .env; set +a
 
 echo; echo "== 4. Cassandra: usuarios con contraseña (cassandra-overrides.yaml) y esquema"
 YAML=/etc/cassandra/cassandra.yaml
@@ -118,6 +125,6 @@ abierto 27017 && echo "  MongoDB:   encendido (27017)" || echo "  MongoDB:   APA
 abierto 9042  && echo "  Cassandra: encendida (9042)"  || echo "  Cassandra: APAGADA"
 echo
 echo "Para abrir el notebook con las contraseñas y 4 GB para Spark (VS Code conectado a WSL):"
-echo "  set -a; source .env.local; set +a; code ."
+echo "  set -a; source .env; set +a"
 echo "Después de reiniciar Windows o WSL, vuelva a encender las bases:"
 echo "  sudo service cassandra start; mongod --config conf/mongodb/mongod.conf --fork"
