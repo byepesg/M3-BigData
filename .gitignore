@@ -22,6 +22,8 @@ data/interim/*
 !data/interim/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+data/external/geo/*
+!data/external/geo/.gitkeep
 
 # Datos y log de MongoDB (dbPath relativo de conf/mongodb/mongod.conf)
 notebooks/Entrega02/data/
@@ -40,4 +42,3 @@ data/tmp/
 # Bases y temporales locales: no se suben
 data/mongodb/
 notebooks/*/data/
-.env
