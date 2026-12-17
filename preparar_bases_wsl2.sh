@@ -7,6 +7,9 @@
 # ============================================================
 set -uo pipefail
 [ -f README.md ] && [ -d notebooks ] || { echo "Ejecute este script desde la raíz del repositorio (M3-BigData)"; exit 1; }
+command -v python >/dev/null && python -c 'import sys; sys.exit(0 if sys.version_info[:2] <= (3, 13) else 1)' \
+  || { echo "Active primero el entorno Linux (source .venv/bin/activate): se necesita 'python' 3.13 o menor (cqlsh no funciona con 3.14)"; exit 1; }
+parar_mongod() { pkill -x mongod 2>/dev/null; for i in $(seq 1 30); do pgrep -x mongod >/dev/null || return 0; sleep 1; done; pkill -9 -x mongod; sleep 2; }
 abierto() { timeout 2 bash -c "</dev/tcp/127.0.0.1/$1" 2>/dev/null; }
 
 echo; echo "== 1. Archivos de configuración de la Entrega 2"
@@ -18,11 +21,11 @@ echo; echo "== 2. Instalación de MongoDB 8.0 y Cassandra 5.0 (repositorios ofic
 if ! command -v mongod >/dev/null || ! command -v cassandra >/dev/null; then
   sudo apt-get update
   sudo apt-get install -y curl gnupg lsb-release openjdk-17-jdk
-  if [ ! -f /etc/apt/sources.list.d/mongodb-org-8.0.list ]; then
-    curl -fsSL https://www.mongodb.org/static/pgp/server-8.0.asc | sudo gpg --dearmor --yes -o /usr/share/keyrings/mongodb-server-8.0.gpg
-    echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu $(lsb_release -cs)/mongodb-org/8.0 multiverse" \
-      | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list
-  fi
+  # MongoDB aún no publica paquetes para Ubuntu 26.04 (resolute): se usa el repositorio de 24.04 (noble)
+  MONGO_SUITE=$(lsb_release -cs); [ "$MONGO_SUITE" = "resolute" ] && MONGO_SUITE=noble
+  curl -fsSL https://www.mongodb.org/static/pgp/server-8.0.asc | sudo gpg --dearmor --yes -o /usr/share/keyrings/mongodb-server-8.0.gpg
+  echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu $MONGO_SUITE/mongodb-org/8.0 multiverse" \
+    | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list
   if [ ! -f /etc/apt/sources.list.d/cassandra.sources.list ]; then
     sudo mkdir -p /etc/apt/keyrings
     sudo curl -fsSL -o /etc/apt/keyrings/apache-cassandra.asc https://downloads.apache.org/cassandra/KEYS
@@ -95,7 +98,7 @@ cqlsh -u cargador -p "$CASSANDRA_PASSWORD" -k elecciones -e "DESCRIBE TABLES"
 echo; echo "== 5. MongoDB: usuarios primero, autenticación después"
 CONF=conf/mongodb/mongod.conf
 sudo service mongod stop 2>/dev/null || true          # el servicio del paquete no se usa: se arranca con la configuración del proyecto
-pkill -x mongod 2>/dev/null; sleep 2
+parar_mongod
 python3 - "$CONF" <<'PY'
 import sys
 ruta = sys.argv[1]; texto = open(ruta).read()
@@ -110,7 +113,7 @@ import sys
 ruta = sys.argv[1]; texto = open(ruta).read()
 open(ruta, "w").write(texto.replace("# security:\n#   authorization: enabled", "security:\n  authorization: enabled"))
 PY
-pkill -x mongod; sleep 3
+parar_mongod
 mongod --config "$CONF" --fork || { echo "MongoDB no arrancó con autenticación: revise data/mongodb/mongod.log"; exit 1; }
 sleep 3
 python - <<'PY'
