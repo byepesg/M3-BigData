@@ -1,95 +1,171 @@
-# Correspondencias Registraduría -> DANE que no se resuelven por nombre.
-# Complete 'divipola_dane' (5 dígitos) y vuelva a ejecutar la celda.
+# Correspondencias Registraduría -> DANE que no se resuelven por nombre (paso 7, RF-05).
+# Clave: dep-mun de la Registraduría. 'divipola_dane' tiene prioridad sobre el cruce de la Entrega 3.
+# Revisado a mano contra la DIVIPOLA del DANE (data/raw/dane/divipola_dane.csv): 'nombre_dane' es el nombre oficial.
+# Los dos últimos corrigen cruces aproximados de la Entrega 3 que cayeron en un municipio homónimo de otro departamento.
+
 01-031:
-  divipola_dane: null
+  divipola_dane: '05042'
   nombre_registraduria: ANTIOQUIA (ANTIOQUIA)
+  nombre_dane: SANTA FÉ DE ANTIOQUIA
+  nota: nombre oficial más largo
 01-058:
-  divipola_dane: null
+  divipola_dane: '05101'
   nombre_registraduria: BOLIVAR (ANTIOQUIA)
+  nombre_dane: CIUDAD BOLÍVAR
+  nota: nombre oficial más largo
 01-168:
-  divipola_dane: null
+  divipola_dane: '05585'
   nombre_registraduria: PUERTO NARE-LA MAGDALENA (ANTIOQUIA)
+  nombre_dane: PUERTO NARE
+  nota: la Registraduría agrega el corregimiento
 01-223:
-  divipola_dane: null
+  divipola_dane: '05647'
   nombre_registraduria: SAN ANDRES (ANTIOQUIA)
+  nombre_dane: SAN ANDRÉS DE CUERQUÍA
+  nota: nombre oficial más largo
 01-235:
-  divipola_dane: null
+  divipola_dane: '05664'
   nombre_registraduria: SAN PEDRO (ANTIOQUIA)
+  nombre_dane: SAN PEDRO DE LOS MILAGROS
+  nota: San Pedro de Urabá tiene su propio código en la Registraduría
 01-244:
-  divipola_dane: null
+  divipola_dane: '05674'
   nombre_registraduria: SAN VICENTE (ANTIOQUIA)
+  nombre_dane: SAN VICENTE FERRER
+  nota: nombre oficial más largo
 01-300:
-  divipola_dane: null
+  divipola_dane: '05893'
   nombre_registraduria: YONDO-CASABE (ANTIOQUIA)
+  nombre_dane: YONDÓ
+  nota: la Registraduría agrega el corregimiento
 05-001:
-  divipola_dane: null
+  divipola_dane: '13001'
   nombre_registraduria: CARTAGENA (BOLIVAR)
+  nombre_dane: CARTAGENA DE INDIAS
+  nota: nombre oficial más largo
 05-043:
-  divipola_dane: null
+  divipola_dane: '13468'
   nombre_registraduria: MOMPOS (BOLIVAR)
+  nombre_dane: SANTA CRUZ DE MOMPOX
+  nota: nombre oficial y otra grafía (S/X)
 07-112:
-  divipola_dane: null
+  divipola_dane: '15332'
   nombre_registraduria: GUICAN (BOYACA)
+  nombre_dane: GÜICÁN DE LA SIERRA
+  nota: nombre oficial más largo
 11-043:
-  divipola_dane: null
+  divipola_dane: '19418'
   nombre_registraduria: LOPEZ (MICAY) (CAUCA)
+  nombre_dane: LÓPEZ DE MICAY
+  nota: paréntesis en la Registraduría
 11-061:
-  divipola_dane: null
+  divipola_dane: '19548'
   nombre_registraduria: PIENDAMO (CAUCA)
+  nombre_dane: PIENDAMÓ - TUNÍA
+  nota: nombre oficial más largo
 11-085:
-  divipola_dane: null
+  divipola_dane: '19760'
   nombre_registraduria: SOTARA (PAISPAMBA) (CAUCA)
+  nombre_dane: SOTARÁ - PAISPAMBA
+  nota: paréntesis en la Registraduría
 13-034:
-  divipola_dane: null
+  divipola_dane: '23586'
   nombre_registraduria: PURISIMA (CORDOBA)
+  nombre_dane: PURÍSIMA DE LA CONCEPCIÓN
+  nota: nombre oficial más largo
 15-304:
-  divipola_dane: null
+  divipola_dane: '25843'
   nombre_registraduria: UBATE (CUNDINAMARCA)
+  nombre_dane: VILLA DE SAN DIEGO DE UBATÉ
+  nota: nombre oficial más largo
 17-016:
-  divipola_dane: null
+  divipola_dane: '27245'
   nombre_registraduria: EL CARMEN (CHOCO)
+  nombre_dane: EL CARMEN DE ATRATO
+  nota: único El Carmen del Chocó (Carmen del Darién es 27150, con otro nombre en la Registraduría)
 17-060:
-  divipola_dane: null
-  nombre_registraduria: UNION PANAMERICANA (LAS ANIMAS (CHOCO)
+  divipola_dane: '27810'
+  nombre_registraduria: UNION PANAMERICANA (LAS ANIMAS) (CHOCO)
+  nombre_dane: UNIÓN PANAMERICANA
+  nota: la Registraduría agrega la cabecera
 23-034:
-  divipola_dane: null
+  divipola_dane: '52224'
   nombre_registraduria: CUASPUD (CARLOSAMA) (NARIÑO)
+  nombre_dane: CUASPUD CARLOSAMA
+  nota: paréntesis en la Registraduría
 23-043:
-  divipola_dane: null
+  divipola_dane: '52258'
   nombre_registraduria: EL TABLON (NARIÑO)
+  nombre_dane: EL TABLÓN DE GÓMEZ
+  nota: nombre oficial más largo
 23-139:
-  divipola_dane: null
+  divipola_dane: '52835'
   nombre_registraduria: TUMACO (NARIÑO)
+  nombre_dane: SAN ANDRÉS DE TUMACO
+  nota: nombre oficial más largo
 25-001:
-  divipola_dane: null
+  divipola_dane: '54001'
   nombre_registraduria: CUCUTA (NORTE DE SAN)
+  nombre_dane: SAN JOSÉ DE CÚCUTA
+  nota: nombre oficial más largo
 27-071:
-  divipola_dane: null
+  divipola_dane: '68235'
   nombre_registraduria: EL CARMEN (SANTANDER)
+  nombre_dane: EL CARMEN DE CHUCURÍ
+  nota: único El Carmen de Santander
 28-260:
-  divipola_dane: null
+  divipola_dane: '70742'
   nombre_registraduria: SINCE (SUCRE)
+  nombre_dane: SAN LUIS DE SINCÉ
+  nota: nombre oficial más largo
 28-300:
-  divipola_dane: null
+  divipola_dane: '70820'
   nombre_registraduria: TOLU (SUCRE)
+  nombre_dane: SANTIAGO DE TOLÚ
+  nota: nombre oficial más largo
 28-320:
-  divipola_dane: null
+  divipola_dane: '70823'
   nombre_registraduria: TOLUVIEJO (SUCRE)
+  nombre_dane: SAN JOSÉ DE TOLUVIEJO
+  nota: nombre oficial más largo
 29-076:
-  divipola_dane: null
+  divipola_dane: '73443'
   nombre_registraduria: MARIQUITA (TOLIMA)
+  nombre_dane: SAN SEBASTIÁN DE MARIQUITA
+  nota: nombre oficial más largo
 31-001:
-  divipola_dane: null
+  divipola_dane: '76001'
   nombre_registraduria: CALI (VALLE)
+  nombre_dane: SANTIAGO DE CALI
+  nota: nombre oficial más largo
 31-022:
-  divipola_dane: null
+  divipola_dane: '76111'
   nombre_registraduria: BUGA (VALLE)
+  nombre_dane: GUADALAJARA DE BUGA
+  nota: nombre oficial más largo
 52-060:
-  divipola_dane: null
+  divipola_dane: '50689'
   nombre_registraduria: SAN MARTIN DE LOS LLANOS (META)
+  nombre_dane: SAN MARTÍN
+  nota: el DANE no usa el apellido «de los Llanos»; la sugerencia automática (San Martín de Loba, Bolívar) era de otro departamento
 68-010:
-  divipola_dane: null
+  divipola_dane: '97777'
   nombre_registraduria: MORICHAL (PAPUNAGUA) (VAUPES)
+  nombre_dane: PAPUNAHUA
+  nota: área no municipalizada; el DANE usa el nombre del río (Morichal Nuevo, 94888, es de Guainía)
 68-013:
-  divipola_dane: null
+  divipola_dane: '97511'
   nombre_registraduria: BUENOS AIRES (PACOA) (VAUPES)
+  nombre_dane: PACOA
+  nota: área no municipalizada; el DANE usa el nombre de la cabecera
+# --- Correcciones de cruces aproximados de la Entrega 3 ---
+56-001:
+  divipola_dane: '88001'
+  nombre_registraduria: SAN ANDRES (SAN ANDRES)
+  nombre_dane: SAN ANDRÉS
+  nota: la Entrega 3 lo cruzó por aproximación con San Andrés (Santander, 68669)
+56-004:
+  divipola_dane: '88564'
+  nombre_registraduria: PROVIDENCIA (SAN ANDRES)
+  nombre_dane: PROVIDENCIA
+  nota: la Entrega 3 lo cruzó por aproximación con Providencia (Nariño, 52565)
