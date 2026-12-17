@@ -33,3 +33,7 @@ graphviz==0.20.3
 # --- Calidad ---
 pre-commit
 pytest
+matplotlib
+geopandas
+pyogrio
+shapely
