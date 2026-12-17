@@ -17,6 +17,7 @@ Proyecto aplicado del módulo de Big Data (M3) — Universidad Nacional de Colom
 - [Instalación](#instalación)
 - [Uso](#uso)
 - [Paso a paso en Windows](#paso-a-paso-en-windows)
+- [Problemas frecuentes](#problemas-frecuentes)
 - [Estado del proyecto](#estado-del-proyecto)
 - [Entregas y cronograma](#entregas-y-cronograma)
 - [Alcance y consideraciones](#alcance-y-consideraciones)
@@ -60,6 +61,8 @@ Los resultados de P2 sirven además como control de calidad para P1: si las corr
 | DANE | Codificación DIVIPOLA | Normalización de los códigos territoriales |
 
 **Unidad de análisis: el puesto de votación.** Solo el 63,4 % de los puestos conserva el mismo número de mesas entre elecciones, mientras que el 99,8 % conserva el mismo nombre. Por eso la mesa no garantiza el mismo electorado y el puesto sí. Para P1 solo se usan puestos con electorado estable: cambio de potencial menor al 5 %, con corridas adicionales al 2 % y al 10 %.
+
+**Códigos DANE.** La correspondencia Registraduría → DANE de la Entrega 3 se completa con `layouts/correspondencia_dane_excepciones.yaml`, revisado a mano: 31 municipios cuyo nombre no coincide (p. ej. CALI → Santiago de Cali, 76001) y 2 cruces aproximados que habían caído en un municipio homónimo de otro departamento (San Andrés y Providencia). El código del YAML tiene prioridad sobre el de *silver*.
 
 > Los datos crudos no se versionan en el repositorio por su tamaño. La carpeta `data/raw/` se llena al ejecutar el notebook de la Entrega 3, que descarga los paquetes oficiales y verifica su SHA-256 (ver [Uso](#uso)).
 
@@ -113,7 +116,7 @@ El proyecto se divide en **tres piezas**, como bloques de lego. Cada pieza va de
 | **1** — Datos curados | Pieza 1 → piezas 2 y 3 | Esquema Parquet + generador de datos de prueba |
 | **1b** — Correcciones | Pieza 2 → Pieza 3 | Dataset `correcciones_puesto` |
 | **2** — Dashboard | Cada pieza → dashboard | Módulo de servicios y página de Streamlit |
-| **3** — Mediciones | Cada pieza → informe de P3 | Tiempos en un formato común de CSV |
+| **3** — Mediciones | Cada pieza → informe de P3 | Tiempos en un formato común de CSV: `pieza, motor, consulta_id, n_registros, nucleos, concurrencia, latencia_ms, timestamp` |
 
 ---
 
@@ -141,11 +144,14 @@ M3-BigData/
 │   │   ├── conf/            #   copia histórica de la configuración (la vigente está en conf/)
 │   │   └── scripts/         #   instalar_macos.sh, instalar_wsl2.sh, preparar_mongodb.py
 │   ├── Entrega03/           # Entendimiento de los datos; ingesta a bronze y carga a silver
-│   └── Entrega04/           # Calidad, limpieza, gold y carga en MongoDB y Cassandra
+│   └── Entrega04/           # Limpieza, gold, cargas, verificaciones y pruebas de H1 y H2
 ├── observatorio/            # Dashboard en Streamlit (esqueleto; pendiente)
-├── benchmarks/              # Latencias medidas (formato del conector 3)
-├── results/metrics/         # Tiempos de carga y bitácora de la limpieza
-├── scripts/                 # preparar_mongodb.py (usuarios e índices)
+├── benchmarks/              # Latencias y tiempos de Spark (formato del conector 3)
+├── results/metrics/         # Tiempos de carga, bitácora de la limpieza, verificaciones y pruebas de H1 y H2
+├── scripts/
+│   ├── preparar_mongodb.py  #   usuarios e índices de MongoDB
+│   └── medir_latencia.py    #   latencia de Cassandra fuera del notebook (RNF-01)
+├── Makefile                 # make all: reconstrucción completa (RNF-06)
 ├── preparar_bases.sh        # Instala y prepara MongoDB y Cassandra en macOS
 ├── preparar_bases_wsl2.sh   # Lo mismo en Windows (WSL2 / Ubuntu)
 ├── preparar_mongodb_local.sh# Solo MongoDB en macOS (si falla la parte de MongoDB del anterior)
@@ -172,6 +178,7 @@ La guía completa (requisitos, configuración, problemas frecuentes) está en el
 | MongoDB Community | 8.0 | |
 | Apache Cassandra | 5.0.x | |
 | Graphviz | — | Diagramas de los notebooks |
+| GNU Make | — | `make all` (en macOS viene con las Command Line Tools; en WSL2: `sudo apt install make`) |
 
 **Windows:** todo se instala y se ejecuta dentro de **WSL2 (Ubuntu)**, porque Cassandra no corre en Windows nativo. El repositorio se clona en el sistema de archivos de Linux (`~/M3-BigData`), no en `/mnt/c`.
 
@@ -196,8 +203,7 @@ Después: cerrar y abrir VS Code, elegir **Select Kernel → M3-BigData (Python 
 
 ```bash
 source .venv/bin/activate
-bash preparar_bases.sh          # macOS
-bash preparar_bases_wsl2.sh     # Windows, dentro de WSL2
+make bases                      # elige solo: preparar_bases.sh (macOS) o preparar_bases_wsl2.sh (WSL2)
 ```
 
 El *script* instala MongoDB y Cassandra si faltan, activa la autenticación de las dos, crea los usuarios (`cargador` escribe, `lector` solo lee), el *keyspace* `elecciones` con sus seis tablas y el archivo **`.env`** con contraseñas aleatorias. `.env` no se sube a Git; para ver una contraseña: `grep MONGO .env`.
@@ -224,20 +230,61 @@ Para apagarlas: `brew services stop cassandra` o `sudo service cassandra stop`, 
 
 Los notebooks se guardan **ya ejecutados**, con todas sus tablas y cifras. Para revisar una entrega basta con abrirlo en VS Code o en GitHub.
 
-### Reproducir el *pipeline* completo
+### Reproducir el *pipeline* completo con un comando (RNF-06)
 
-Con el entorno instalado, el *kernel* **M3-BigData (Python 3.11)** y las bases encendidas:
+Con el entorno instalado y las dos bases encendidas:
+
+```bash
+source .venv/bin/activate
+make verificar      # revisa .env, paquetes y que MongoDB y Cassandra respondan
+make all            # Entrega 3 y luego Entrega 4, guardando las salidas en los mismos notebooks
+```
+
+| Comando | Qué hace |
+|---|---|
+| `make all` | `verificar`, `e3` y `e4`: de la descarga a *bronze* hasta las pruebas de H1 y H2 |
+| `make e3` / `make e4` | Ejecuta una sola entrega (`jupyter nbconvert --execute --inplace`, sin límite de tiempo) |
+| `make bases` | Instala y prepara MongoDB y Cassandra (macOS o WSL2) |
+| `make consultas` | Consultas de referencia Q1–Q3 desde la terminal |
+| `make latencia` | Latencia de Cassandra con 50 consultas concurrentes fuera del notebook (mejor con Spark apagado) |
+| `make limpiar-derivados` | Borra `data/interim` y `data/processed` (pide confirmación; nunca toca `data/raw`) |
+
+### Reproducir paso a paso en VS Code
 
 | Orden | Notebook | Qué hace | Tiempo aprox. |
 |---|---|---|---|
 | 1 | `notebooks/Entrega03/M3U4_fase_3_Entendimiento_de_los_datos.ipynb` | Descarga a *bronze* (SHA-256), correspondencia DANE y carga a *silver* con Spark | 20–30 min |
-| 2 | `notebooks/Entrega04/M3U5_fase_4_Preparacion_de_los_datos.ipynb` | Limpieza (pasos 1–13), *gold* (14–16), carga en MongoDB y Cassandra (17–18) y latencia (19) | ~30 min |
+| 2 | `notebooks/Entrega04/M3U5_fase_4_Preparacion_de_los_datos.ipynb` | Limpieza (pasos 1–13), *gold* (14–16), cargas (17–18), latencia y consultas (19–20), verificaciones y pruebas (21–26) | 45–75 min con todo el país en Cassandra |
 
 En el notebook de la Entrega 4: **Restart** del *kernel*, ir a la celda `# Contraseñas y parámetros de .env` (inicio de la sección 2.2) y elegir **Run Below**. La sección 1.1 (DuckDB) es independiente y no hace falta para lo demás.
 
-**Retomar sin repetir la limpieza.** Si el *kernel* se reinicia, basta con ejecutar las cuatro celdas de configuración de la sección 2.2 y luego **Run Below** desde la celda `if "limpios" not in globals():` del inicio de la sección 2.3: lee de `data/interim/` lo que ya quedó escrito.
+**Retomar sin repetir la limpieza.** Si el *kernel* se reinicia, basta con ejecutar las celdas de configuración de la sección 2.2 y luego **Run Below** desde la celda `if "limpios" not in globals():` del inicio de la sección 2.3: lee de `data/interim/` lo que ya quedó escrito. Si cambió el YAML de excepciones DANE, conviene repetir desde el paso 7.
 
-**Parámetros** (en `.env`): `SPARK_MEMORIA` (6g con las bases apagadas, 4g con ellas encendidas) y `CASSANDRA_DEPTOS_MESA` (departamentos que se cargan en las tablas de mesa del Senado; vacío = todo el país).
+### Qué hace la sección 2.4 de la Entrega 4
+
+| Paso | Requisito | Qué deja |
+|---|---|---|
+| 21 | RF-17 | Completa las tablas de mesa de Cassandra y compara las seis tablas con *gold* (filas, llaves, sumas y una muestra de respuestas) → `results/metrics/e4_verificacion_cassandra.csv` |
+| 22 | RF-15 | Prueba de búsqueda sin tildes ni mayúsculas («PEREZ» = «Pérez») en MongoDB |
+| 23 | RNF-01 | Latencia de Q1 y Q3 medida con `scripts/medir_latencia.py` → `benchmarks/pieza_3.csv` |
+| 24 | RF-12, H2 | Prueba de tendencia de Page dentro del puesto (Presidencia < Cámara < Senado) con intervalos *bootstrap* → `results/metrics/e4_prueba_h2.csv` |
+| 25 | H1 | Afinidad con intervalos *bootstrap*, χ² de desvíos por departamento y control de P2 → `results/metrics/e4_prueba_h1_*.csv` |
+| 26 | RF-13 | Tiempo de cada trabajo de Spark, marcado con su paso → `benchmarks/e4_preparacion_spark.csv` |
+
+### Parámetros (en `.env`)
+
+| Variable | Por defecto | Para qué |
+|---|---|---|
+| `SPARK_MEMORIA` | `6g` | Memoria de Spark: 6g con las bases apagadas, **4g con ellas encendidas** |
+| `SPARK_NUCLEOS` | `4` | Núcleos de Spark |
+| `CASSANDRA_DEPTOS_MESA` | vacío | Departamentos de las tablas de mesa en el paso 18 (vacío = todo el país; el paso 21 completa los que falten) |
+| `CASSANDRA_MESAS` | `1` | `0` omite las tablas de mesa |
+| `CASSANDRA_TRUNCAR` | `1` | El paso 18 vacía las tablas antes de cargar (evita filas viejas con otras llaves) |
+| `CASSANDRA_COMPLETAR` | `1` | El paso 21 carga los departamentos que falten antes de verificar |
+| `N_CONSULTAS` | `1000` | Consultas por medición de latencia (pasos 19 y 23) |
+| `LATENCIA_PROCESOS` | `4` | Procesos que reparten las 50 consultas concurrentes (paso 23) |
+| `BOOTSTRAP_B` / `BOOTSTRAP_B_H1` | `2000` / `500` | Réplicas *bootstrap* de H2 y H1 |
+| `AFINIDAD_MIN_PUESTOS` | `30` | Puestos mínimos para calcular la afinidad de un departamento |
 
 ### Consultar las bases
 
@@ -273,10 +320,10 @@ Todo se hace **dentro de WSL2 (Ubuntu)**; Cassandra no corre en Windows nativo.
    ```bash
    cd ~ && git clone https://github.com/byepesg/M3-BigData.git && cd M3-BigData
    ```
-4. **Instalar el entorno:** `bash notebooks/Entrega02/scripts/instalar_wsl2.sh` y luego `source .venv/bin/activate`.
-5. **Preparar las bases:** `bash preparar_bases_wsl2.sh` (pide la contraseña de Ubuntu para `sudo`).
-6. **Generar los datos:** ejecutar los notebooks de las Entregas 3 y 4, en ese orden (ver [Uso](#uso)).
-7. **Probar:** `python consultas_bases.py`.
+4. **Instalar el entorno:** `bash notebooks/Entrega02/scripts/instalar_wsl2.sh`, `sudo apt install make` y luego `source .venv/bin/activate`.
+5. **Preparar las bases:** `make bases` (pide la contraseña de Ubuntu para `sudo`).
+6. **Generar los datos:** `make all`, o los notebooks de las Entregas 3 y 4 en ese orden (ver [Uso](#uso)).
+7. **Probar:** `make consultas`.
 
 **Cada vez que se reinicia Windows:**
 
@@ -284,6 +331,42 @@ Todo se hace **dentro de WSL2 (Ubuntu)**; Cassandra no corre en Windows nativo.
 cd ~/M3-BigData && source .venv/bin/activate
 sudo service cassandra start; mongod --config conf/mongodb/mongod.conf --fork
 ```
+
+---
+
+## Problemas frecuentes
+
+| Síntoma | Causa | Qué hacer |
+|---|---|---|
+| `WriteTimeoutException ... 0 acknowledged the write` en el paso 18 o 21 | Spark escribe más rápido de lo que Cassandra alcanza a guardar en un portátil | Confirmar que Cassandra sigue viva (`nodetool status` → `UN`), usar `SPARK_MEMORIA=4g` y volver a ejecutar la celda (repetir no duplica filas). Si persiste, subir `write_request_timeout` a `10000ms` en `cassandra.yaml` y reiniciar Cassandra |
+| `Py4JNetworkError` / `Connection refused` a mitad del notebook | La JVM de Spark se quedó sin memoria | Reiniciar el *kernel* y retomar desde la sección 2.3 (ver [Uso](#uso)) |
+| `Authentication failed` en MongoDB | Usuario o contraseña que no corresponden (p. ej. la de `admin` con el usuario `lector`) | Revisar `grep MONGO .env` y ejecutar desde la raíz del repositorio |
+| Disco lleno después de varias cargas en Cassandra | Cada `TRUNCATE` deja una copia (*snapshot*) | `nodetool clearsnapshot --all` |
+| Q1 no cumple p99 < 100 ms en el paso 19 | La medición dentro del *kernel* incluye al cliente (hilos de Python) | Ver el paso 23 o `make latencia` con Spark apagado |
+
+---
+
+## Estado del proyecto
+
+| Componente | Estado | Dónde |
+|---|---|---|
+| Ingesta, *bronze* y *silver* | ✅ | Entrega 3 |
+| Limpieza y conciliación | ✅ 193 772 539 registros, sin pérdidas | Entrega 4, pasos 1–13 |
+| Códigos DANE (RF-05) | ✅ 31 municipios + 2 correcciones en el YAML | Entrega 4, paso 7 (tabla 32a) |
+| *Gold*: resultados por puesto, correcciones (P2), afinidad y desvíos (P1) | ✅ | Entrega 4, pasos 14–16 |
+| MongoDB: un documento por puesto, con índices | ✅ 14 439 documentos | Entrega 4, paso 17 |
+| Cassandra: seis tablas de consulta, todo el país (RF-17) | 🟡 Implementado; confirmar la verificación con *gold* (tabla 60) | Entrega 4, pasos 18 y 21 |
+| Búsqueda sin tildes (RF-15) | 🟡 Implementado; confirmar con la tabla 62 | Entrega 4, paso 22 |
+| Latencia (RNF-01, RNF-02) | 🟡 MongoDB cumple; Cassandra Q3 cumple; Q1 se repite fuera del *kernel* | Entrega 4, pasos 19 y 23 |
+| Prueba de H2 (RF-12, Pieza 2) | 🟡 Implementada; resultados en la tabla 64 | Entrega 4, paso 24 |
+| Prueba de H1 (Pieza 3) | 🟡 Implementada; resultados en las tablas 65 y 66 | Entrega 4, paso 25 |
+| Tiempos de Spark (RF-13) | 🟡 Implementado; resultados en la tabla 67 | Entrega 4, paso 26 |
+| Reconstrucción con un comando (RNF-06) | ✅ `make all` | `Makefile` |
+| Estudio de P3 (Pieza 1): Q1–Q3 en Spark, DuckDB, MongoDB y Cassandra | ⏳ | `benchmarks/` |
+| Dashboard en Streamlit (Datos, Puestos, Territorio) | ⏳ | `observatorio/` |
+| Pruebas automáticas | ⏳ | `tests/` (por crear) |
+
+🟡 = el código está en el notebook; el estado pasa a ✅ cuando la ejecución completa confirme el resultado.
 
 ---
 
@@ -303,26 +386,8 @@ El proyecto dura **4 semanas**, del jueves 19 de noviembre al miércoles 16 de d
 | [Entrega 1](notebooks/Entrega01/) | Entendimiento del negocio, alcance, plan, arquitectura y requisitos | ✅ Entregada |
 | [Entrega 2](notebooks/Entrega02/) | Selección y justificación de tecnologías, instalación, requisitos del sistema, configuración y rendimiento | ✅ Entregada |
 | [Entrega 3](notebooks/Entrega03/) | Entendimiento de los datos; ingesta a *bronze* (SHA-256), correspondencia DANE y carga a *silver* | ✅ Entregada |
-| [Entrega 4](notebooks/Entrega04/) | Calidad y limpieza de los datos (13 pasos con conciliación), *gold* por puesto y carga en MongoDB y Cassandra | ✅ Lista |
-| Entregas siguientes | Pruebas de H1 y H2, estudio de P3, dashboard e informe final | ⏳ En curso |
-
----
-
-## Estado del proyecto
-
-| Componente | Estado | Dónde |
-|---|---|---|
-| Ingesta, *bronze* y *silver* | ✅ | Entrega 3 |
-| Limpieza y conciliación | ✅ 193 772 539 registros, sin pérdidas | Entrega 4, pasos 1–13 |
-| *Gold*: resultados por puesto, correcciones (P2), afinidad y desvíos (P1) | ✅ | Entrega 4, pasos 14–16 |
-| MongoDB: un documento por puesto, con índices | ✅ 14 439 documentos | Entrega 4, paso 17 |
-| Cassandra: seis tablas de consulta | 🟡 Tablas de mesa del Senado cargadas solo para algunos departamentos | Entrega 4, paso 18 |
-| Latencia (RNF-01, RNF-02) | 🟡 MongoDB cumple; en Cassandra, Q3 cumple y Q1 está por repetir con calentamiento | Entrega 4, paso 19 |
-| Códigos DANE de 31 municipios | 🟡 Pendientes en `layouts/correspondencia_dane_excepciones.yaml` | Entrega 4, paso 7 |
-| Prueba de H1 (P1, Pieza 3) | ⏳ | `data/processed/afinidad_lista_candidato`, `desvios_puesto` |
-| Prueba de H2 (P2, Pieza 2) | ⏳ | `data/processed/correcciones_puesto` |
-| Estudio de P3 (Pieza 1): Q1–Q3 en Spark, DuckDB, MongoDB y Cassandra | ⏳ | `benchmarks/` |
-| Dashboard en Streamlit (Datos, Puestos, Territorio) | ⏳ | `observatorio/` |
+| [Entrega 4](notebooks/Entrega04/) | Limpieza (13 pasos con conciliación), *gold* por puesto, cargas en MongoDB y Cassandra, verificaciones y pruebas de H1 y H2 | ✅ Lista |
+| Entregas siguientes | Estudio de P3, dashboard e informe final | ⏳ En curso |
 
 ---
 
@@ -330,7 +395,7 @@ El proyecto dura **4 semanas**, del jueves 19 de noviembre al miércoles 16 de d
 
 **Incluye:** Senado (circunscripción nacional), Cámara (solo para P2) y primera vuelta presidencial de 2026; preconteo y escrutinio; puestos de votación en Colombia.
 
-**No incluye:** voto en el exterior, circunscripciones especiales, segunda vuelta, cálculo de curules, predicción electoral, API REST para terceros, mapas ni despliegue en la nube.
+**No incluye:** voto en el exterior, circunscripciones especiales, segunda vuelta, cálculo de curules, predicción electoral, API REST para terceros ni despliegue en la nube. Los mapas de la Entrega 4 son ilustrativos (polígonos de fuente abierta reproyectados): sirven para mirar, no para medir.
 
 **Consideraciones metodológicas y éticas:**
 
@@ -356,5 +421,4 @@ El proyecto dura **4 semanas**, del jueves 19 de noviembre al miércoles 16 de d
 ## Créditos y fuentes
 
 - **Datos:** Registraduría Nacional del Estado Civil y DANE. Información pública reutilizada conforme a la Ley 1712 de 2014 (transparencia y acceso a la información pública).
-- **Asistencia de IA:** el equipo usó Claude (Anthropic) como apoyo en la estructuración y redacción de la propuesta, en el diseño de la arquitectura, en la documentación de la instalación y configuración, y en la escritura de código de la preparación de los datos y de la carga en MongoDB y Cassandra (Entrega 4). Las decisiones, los análisis y la validación del contenido son responsabilidad del equipo.
-
+- **Asistencia de IA:** el equipo usó Claude (Anthropic) como apoyo en la estructuración y redacción de la propuesta, en el diseño de la arquitectura, en la documentación de la instalación y configuración, y en la escritura de código de la preparación de los datos, de la carga en MongoDB y Cassandra, de las verificaciones y de las pruebas de H1 y H2 (Entrega 4). Las decisiones, los análisis y la validación del contenido son responsabilidad del equipo.
