@@ -1,0 +1,592 @@
+pieza,motor,consulta_id,n_registros,nucleos,concurrencia,latencia_ms,timestamp
+E4 preparación,Spark,sin paso,0,4,1,736.0,2026-12-17T03:26:48.101000+00:00
+E4 preparación,Spark,sin paso,0,4,1,113.0,2026-12-17T03:26:48.231000+00:00
+E4 preparación,Spark,sin paso,0,4,1,80.0,2026-12-17T03:26:48.326000+00:00
+E4 preparación,Spark,sin paso,0,4,1,91.0,2026-12-17T03:26:48.485000+00:00
+E4 preparación,Spark,Configuración · silver,193772539,4,1,5140.0,2026-12-17T03:26:54.342000+00:00
+E4 preparación,Spark,Configuración · silver,0,4,1,44.0,2026-12-17T03:26:54.412000+00:00
+E4 preparación,Spark,Configuración · DIVIPOL,14430,4,1,271.0,2026-12-17T03:26:55.370000+00:00
+E4 preparación,Spark,Configuración · DIVIPOL,14438,4,1,127.0,2026-12-17T03:26:55.548000+00:00
+E4 preparación,Spark,Paso 1 · Registros en cuarentena,0,4,1,10.0,2026-12-17T03:26:55.594000+00:00
+E4 preparación,Spark,Paso 1 · Registros en cuarentena,0,4,1,20.0,2026-12-17T03:26:55.656000+00:00
+E4 preparación,Spark,Paso 1 · Registros en cuarentena,0,4,1,0.0,2026-12-17T03:26:55.664000+00:00
+E4 preparación,Spark,Paso 2 · Alcance: corporaciones y circunscripciones,193772539,4,1,5105.0,2026-12-17T03:27:00.828000+00:00
+E4 preparación,Spark,Paso 2 · Alcance: corporaciones y circunscripciones,0,4,1,10.0,2026-12-17T03:27:00.850000+00:00
+E4 preparación,Spark,Paso 3 · Formato de las llaves,193772539,4,1,38552.0,2026-12-17T03:27:39.501000+00:00
+E4 preparación,Spark,Paso 3 · Formato de las llaves,0,4,1,8.0,2026-12-17T03:27:39.523000+00:00
+E4 preparación,Spark,Paso 4 · Duplicados,193772539,4,1,161311.0,2026-12-17T03:30:20.985000+00:00
+E4 preparación,Spark,Paso 4 · Duplicados,0,4,1,136991.0,2026-12-17T03:32:38.016000+00:00
+E4 preparación,Spark,Paso 4 · Duplicados,0,4,1,78138.0,2026-12-17T03:33:56.175000+00:00
+E4 preparación,Spark,Paso 4 · Duplicados,0,4,1,0.0,2026-12-17T03:33:56.181000+00:00
+E4 preparación,Spark,Paso 5 · El mismo candidato con otro código de partido,193772539,4,1,59022.0,2026-12-17T03:34:55.352000+00:00
+E4 preparación,Spark,Paso 5 · El mismo candidato con otro código de partido,0,4,1,27.0,2026-12-17T03:34:55.388000+00:00
+E4 preparación,Spark,Paso 6 · Tipo de opción y candidatos retirados,193772539,4,1,10459.0,2026-12-17T03:35:05.925000+00:00
+E4 preparación,Spark,Paso 6 · Tipo de opción y candidatos retirados,0,4,1,7.0,2026-12-17T03:35:05.939000+00:00
+E4 preparación,Spark,Paso 6 · Tipo de opción y candidatos retirados,165555352,4,1,1340.0,2026-12-17T03:35:07.319000+00:00
+E4 preparación,Spark,Paso 6 · Tipo de opción y candidatos retirados,0,4,1,18.0,2026-12-17T03:35:07.349000+00:00
+E4 preparación,Spark,Paso 6 · Tipo de opción y candidatos retirados,0,4,1,8.0,2026-12-17T03:35:07.364000+00:00
+E4 preparación,Spark,Paso 7 · Código DANE faltante,33216600,4,1,1062.0,2026-12-17T03:35:08.522000+00:00
+E4 preparación,Spark,Paso 7 · Código DANE faltante,0,4,1,7.0,2026-12-17T03:35:08.536000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,5.0,2026-12-17T03:35:09.106000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,193772539,4,1,109704.0,2026-12-17T03:36:58.839000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,162591.0,2026-12-17T03:39:41.478000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,54.0,2026-12-17T03:39:41.600000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,57.0,2026-12-17T03:39:41.669000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,59.0,2026-12-17T03:39:41.744000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,14.0,2026-12-17T03:39:41.786000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,193772539,4,1,169510.0,2026-12-17T03:42:31.393000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,66.0,2026-12-17T03:42:31.517000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,55.0,2026-12-17T03:42:31.619000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,52.0,2026-12-17T03:42:31.682000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,45.0,2026-12-17T03:42:31.739000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,10.0,2026-12-17T03:42:31.768000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,8.0,2026-12-17T03:42:31.791000+00:00
+E4 preparación,Spark,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,0,4,1,7.0,2026-12-17T03:42:31.823000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,193772539,4,1,12418.0,2026-12-17T03:42:44.554000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,4681.0,2026-12-17T03:42:36.820000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,4729.0,2026-12-17T03:42:36.895000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,193.0,2026-12-17T03:42:44.764000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,204.0,2026-12-17T03:42:44.994000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,9.0,2026-12-17T03:42:45.029000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,375314,4,1,83.0,2026-12-17T03:42:45.145000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,19.0,2026-12-17T03:42:45.173000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,19.0,2026-12-17T03:42:45.199000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,375314,4,1,86.0,2026-12-17T03:42:45.322000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,7.0,2026-12-17T03:42:45.337000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,253294,4,1,29.0,2026-12-17T03:42:45.396000+00:00
+E4 preparación,Spark,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,0,4,1,5.0,2026-12-17T03:42:45.406000+00:00
+E4 preparación,Spark,Paso 10 · Valores atípicos en la participación por puesto,193772539,4,1,11028.0,2026-12-17T03:42:56.509000+00:00
+E4 preparación,Spark,Paso 10 · Valores atípicos en la participación por puesto,0,4,1,73.0,2026-12-17T03:42:56.588000+00:00
+E4 preparación,Spark,Paso 10 · Valores atípicos en la participación por puesto,0,4,1,597.0,2026-12-17T03:42:57.696000+00:00
+E4 preparación,Spark,Paso 11 · Puestos comparables entre elecciones,0,4,1,136.0,2026-12-17T03:42:58.043000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,375314,4,1,117.0,2026-12-17T03:42:58.307000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,82627031,4,1,8589.0,2026-12-17T03:43:06.782000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,192678102,4,1,13692.0,2026-12-17T03:43:11.901000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,10170.0,2026-12-17T03:43:22.098000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,5652.0,2026-12-17T03:43:27.816000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,46.0,2026-12-17T03:43:27.901000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,46.0,2026-12-17T03:43:27.958000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,51.0,2026-12-17T03:43:28.021000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,9.0,2026-12-17T03:43:28.050000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,10343540,4,1,408.0,2026-12-17T03:43:28.490000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,4.0,2026-12-17T03:43:28.498000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,10343540,4,1,1741.0,2026-12-17T03:43:30.285000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,113.0,2026-12-17T03:43:30.405000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,2.0,2026-12-17T03:43:30.491000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,375314,4,1,193.0,2026-12-17T03:43:30.686000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,10343540,4,1,1919.0,2026-12-17T03:43:32.425000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,780.0,2026-12-17T03:43:33.232000+00:00
+E4 preparación,Spark,Paso 12 · Conteos pareados para P2,0,4,1,10.0,2026-12-17T03:43:33.276000+00:00
+E4 preparación,Spark,Paso 13 · Conciliación y bitácora,193772539,4,1,3959.0,2026-12-17T03:43:37.318000+00:00
+E4 preparación,Spark,Paso 13 · Conciliación y bitácora,0,4,1,6.0,2026-12-17T03:43:37.329000+00:00
+E4 preparación,Spark,Paso 13 · Conciliación y bitácora,0,4,1,3.0,2026-12-17T03:43:37.345000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,193772539,4,1,66585.0,2026-12-17T03:44:44.149000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,21396.0,2026-12-17T03:43:58.961000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,193772539,4,1,111702.0,2026-12-17T03:45:29.279000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,34827.0,2026-12-17T03:45:18.995000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,9064.0,2026-12-17T03:45:38.358000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,8615.0,2026-12-17T03:45:47.001000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,22903.0,2026-12-17T03:46:09.971000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,8.0,2026-12-17T03:46:10.016000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,188933323,4,1,4489.0,2026-12-17T03:46:14.527000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,10.0,2026-12-17T03:46:14.544000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,145.0,2026-12-17T03:46:14.868000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,85.0,2026-12-17T03:46:15.019000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,22952028,4,1,15179.0,2026-12-17T03:46:30.282000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,35.0,2026-12-17T03:46:30.324000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,347,4,1,8.0,2026-12-17T03:46:30.362000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,3617,4,1,23.0,2026-12-17T03:46:30.412000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,13,4,1,4.0,2026-12-17T03:46:30.437000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,13,4,1,4.0,2026-12-17T03:46:30.466000+00:00
+E4 preparación,Spark,Paso 14 · Gold común: resultados por puesto y dimensiones,0,4,1,101.0,2026-12-17T03:46:30.645000+00:00
+E4 preparación,Spark,Paso 15 · Correcciones por puesto,375314,4,1,211.0,2026-12-17T03:46:30.954000+00:00
+E4 preparación,Spark,Paso 15 · Correcciones por puesto,10343540,4,1,1550.0,2026-12-17T03:46:32.306000+00:00
+E4 preparación,Spark,Paso 15 · Correcciones por puesto,0,4,1,57.0,2026-12-17T03:46:32.371000+00:00
+E4 preparación,Spark,Paso 15 · Correcciones por puesto,0,4,1,104.0,2026-12-17T03:46:32.523000+00:00
+E4 preparación,Spark,Paso 15 · Correcciones por puesto,0,4,1,9.0,2026-12-17T03:46:32.555000+00:00
+E4 preparación,Spark,Paso 15 · Correcciones por puesto,43173,4,1,144.0,2026-12-17T03:46:32.736000+00:00
+E4 preparación,Spark,Paso 15 · Correcciones por puesto,0,4,1,52.0,2026-12-17T03:46:32.791000+00:00
+E4 preparación,Spark,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,16207454,4,1,2572.0,2026-12-17T03:46:37.255000+00:00
+E4 preparación,Spark,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,0,4,1,108.0,2026-12-17T03:46:37.379000+00:00
+E4 preparación,Spark,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,420000,4,1,148.0,2026-12-17T03:46:37.607000+00:00
+E4 preparación,Spark,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,0,4,1,44.0,2026-12-17T03:46:37.665000+00:00
+E4 preparación,Spark,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,0,4,1,81.0,2026-12-17T03:46:37.976000+00:00
+E4 preparación,Spark,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,0,4,1,145.0,2026-12-17T03:46:38.567000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,22952028,4,1,18892.0,2026-12-17T03:46:58.086000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,4920.0,2026-12-17T03:47:03.016000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,39.0,2026-12-17T03:47:03.072000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,117.0,2026-12-17T03:47:03.206000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,6.0,2026-12-17T03:47:03.221000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,81.0,2026-12-17T03:47:03.709000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,187.0,2026-12-17T03:47:03.817000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,22952028,4,1,20089.0,2026-12-17T03:47:23.735000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,21785531,4,1,3598.0,2026-12-17T03:47:07.268000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,43173,4,1,2285.0,2026-12-17T03:47:05.970000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,2905.0000000000005,2026-12-17T03:47:06.593000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,2779.0,2026-12-17T03:47:06.609000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,751.0,2026-12-17T03:47:06.732000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,226.0,2026-12-17T03:47:06.832000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,56.0,2026-12-17T03:47:07.339000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,6443.0,2026-12-17T03:47:30.187000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,1423.0,2026-12-17T03:47:31.615000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,507.0,2026-12-17T03:47:32.130000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,155.0,2026-12-17T03:47:32.315000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,421.0,2026-12-17T03:47:32.744000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,529.0,2026-12-17T03:47:33.299000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,132.0,2026-12-17T03:47:33.639000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,212.0,2026-12-17T03:47:33.720000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,22952028,4,1,20662.0,2026-12-17T03:47:54.179000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,21785531,4,1,2885.0,2026-12-17T03:47:36.413000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,43173,4,1,1491.0,2026-12-17T03:47:35.030000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,1987.0,2026-12-17T03:47:35.528000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,1893.0,2026-12-17T03:47:35.541000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,547.0,2026-12-17T03:47:35.587000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,101.0,2026-12-17T03:47:35.640000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,41.0,2026-12-17T03:47:36.467000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,10748.0,2026-12-17T03:48:04.934000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,1506.0,2026-12-17T03:48:06.446000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,602.0,2026-12-17T03:48:07.054000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,891.0,2026-12-17T03:48:08.048000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,561.0,2026-12-17T03:48:09.731000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,478.0,2026-12-17T03:48:11.135000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,464.0,2026-12-17T03:48:12.290000+00:00
+E4 preparación,Spark,Paso 17 · Carga en MongoDB: un documento por puesto,0,4,1,522.0,2026-12-17T03:48:13.533000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,4.0,2026-12-17T03:48:21.686000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:48:21.686000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,21785531,4,1,5773.0,2026-12-17T03:48:27.468000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,627.0,2026-12-17T03:48:28.113000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,6.0,2026-12-17T03:48:28.127000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,103.0,2026-12-17T03:48:28.246000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,43173,4,1,23.0,2026-12-17T03:48:28.294000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:48:28.302000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,103.0,2026-12-17T03:48:28.416000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,6.0,2026-12-17T03:48:28.431000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,138.0,2026-12-17T03:48:28.583000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:48:28.592000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,13.0,2026-12-17T03:48:30.877000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,13.0,2026-12-17T03:48:30.878000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,21785531,4,1,4229.0,2026-12-17T03:48:35.107000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,560.0,2026-12-17T03:48:35.678000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,4.0,2026-12-17T03:48:35.687000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,5.0,2026-12-17T03:48:36.625000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,5.0,2026-12-17T03:48:36.626000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,21785531,4,1,5043.0,2026-12-17T03:48:41.676000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,286.0,2026-12-17T03:48:41.970000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,14286.0,2026-12-17T03:48:56.283000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,114.0,2026-12-17T03:48:56.453000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,43173,4,1,37.0,2026-12-17T03:48:56.518000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,11.0,2026-12-17T03:48:56.535000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,172.0,2026-12-17T03:48:56.758000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,43173,4,1,196.0,2026-12-17T03:48:56.981000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,107.0,2026-12-17T03:48:57.099000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,4.0,2026-12-17T03:48:57.109000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,130.0,2026-12-17T03:48:57.257000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,143.0,2026-12-17T03:48:57.410000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,4.0,2026-12-17T03:48:57.420000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,800.0,2026-12-17T03:48:58.237000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,18707672,4,1,314.0,2026-12-17T03:48:58.577000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:48:58.585000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,18707672,4,1,5579.0,2026-12-17T03:49:04.196000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,17.0,2026-12-17T03:49:04.294000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,591854,4,1,64.0,2026-12-17T03:49:04.379000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,5.0,2026-12-17T03:49:04.392000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,6.0,2026-12-17T03:49:04.437000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,591854,4,1,22610.0,2026-12-17T03:49:27.070000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,20858505,4,1,178.0,2026-12-17T03:49:27.308000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,8.0,2026-12-17T03:49:27.323000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,20858505,4,1,11206.0,2026-12-17T03:49:38.578000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,10.0,2026-12-17T03:49:38.637000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,847446,4,1,54.0,2026-12-17T03:49:38.711000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,4.0,2026-12-17T03:49:38.720000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,6.0,2026-12-17T03:49:38.764000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,15.0,2026-12-17T03:51:28.791000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,12.0,2026-12-17T03:51:28.792000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,21785531,4,1,4794.000000000001,2026-12-17T03:51:33.576000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,264.0,2026-12-17T03:51:33.845000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:51:33.852000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,10.0,2026-12-17T03:51:33.911000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,8.0,2026-12-17T03:51:33.913000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,21785531,4,1,4380.0,2026-12-17T03:51:38.292000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,238.0,2026-12-17T03:51:38.535000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,45024.0,2026-12-17T03:52:23.570000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,144.0,2026-12-17T03:52:23.777000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,43173,4,1,27.0,2026-12-17T03:52:23.839000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,16.0,2026-12-17T03:52:23.859000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,91.0,2026-12-17T03:52:23.995000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,43173,4,1,1569.0,2026-12-17T03:52:25.581000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,101.0,2026-12-17T03:52:25.690000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,5.0,2026-12-17T03:52:25.700000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,302.0,2026-12-17T03:52:26.019000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,158.0,2026-12-17T03:52:26.184000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,5.0,2026-12-17T03:52:26.197000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,2993.0,2026-12-17T03:52:29.207000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,18707672,4,1,75.0,2026-12-17T03:52:29.305000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:52:29.312000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,18707672,4,1,61686.0,2026-12-17T03:53:31.025000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,13.0,2026-12-17T03:53:31.064000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,591854,4,1,36.0,2026-12-17T03:53:31.117000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:53:31.125000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,2.0,2026-12-17T03:53:31.155000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,591854,4,1,34331.0,2026-12-17T03:54:05.497000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,20858505,4,1,98.0,2026-12-17T03:54:05.620000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,6.0,2026-12-17T03:54:05.630000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,20858505,4,1,91859.0,2026-12-17T03:55:37.515000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,6.0,2026-12-17T03:55:37.589000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,847446,4,1,69.0,2026-12-17T03:55:37.695000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,3.0,2026-12-17T03:55:37.702000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,0,4,1,7.0,2026-12-17T03:55:37.747000+00:00
+E4 preparación,Spark,Paso 18 · Carga en Cassandra: una tabla por consulta,847446,4,1,47678.0,2026-12-17T03:56:25.448000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,22952028,4,1,21890.0,2026-12-17T04:14:15.521000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,5307.0,2026-12-17T04:14:20.843000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,33.0,2026-12-17T04:14:20.898000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,237.0,2026-12-17T04:14:21.149000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,21785531,4,1,1082.0,2026-12-17T04:14:22.686000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,17.0,2026-12-17T04:14:22.710000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,89.0,2026-12-17T04:14:22.856000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,43173,4,1,30.0,2026-12-17T04:14:22.907000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,9.0,2026-12-17T04:14:22.922000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,4.0,2026-12-17T04:14:22.944000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,3.0,2026-12-17T04:14:22.944000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,21785531,4,1,4311.0,2026-12-17T04:14:27.259000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,331.0,2026-12-17T04:14:27.595000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,3.0,2026-12-17T04:14:27.602000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,74.0,2026-12-17T04:14:28.420000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,43173,4,1,10.0,2026-12-17T04:14:28.445000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,6.0,2026-12-17T04:14:28.455000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,22952028,4,1,23321.0,2026-12-17T04:15:20.097000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,5707.0,2026-12-17T04:15:25.813000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,21.0,2026-12-17T04:15:25.881000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,104.0,2026-12-17T04:15:25.994000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,21785531,4,1,1096.0,2026-12-17T04:15:27.511000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,10.0,2026-12-17T04:15:27.525000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,74.0,2026-12-17T04:15:27.621000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,43173,4,1,19.0,2026-12-17T04:15:27.655000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,4.0,2026-12-17T04:15:27.663000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,3.0,2026-12-17T04:15:27.681000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,3.0,2026-12-17T04:15:27.682000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,21785531,4,1,4580.0,2026-12-17T04:15:32.262000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,333.0,2026-12-17T04:15:32.606000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,6.0,2026-12-17T04:15:32.617000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,72.0,2026-12-17T04:15:33.318000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,43173,4,1,11.0,2026-12-17T04:15:33.344000+00:00
+E4 preparación,Spark,Paso 19 · Verificación de las cargas y primera medición de latencia,0,4,1,4.0,2026-12-17T04:15:33.351000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,144977065,4,1,468.0,2026-12-17T04:15:52.614000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:15:52.632000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,7549905,4,1,36.0,2026-12-17T04:15:52.682000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,2.0,2026-12-17T04:15:52.688000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,7549905,4,1,33786.0,2026-12-17T04:16:26.521000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,10.0,2026-12-17T04:16:26.590000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,323675,4,1,30.0,2026-12-17T04:16:26.633000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:16:26.641000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:16:26.677000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,323675,4,1,19863.0,2026-12-17T04:16:46.553000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,6347292,4,1,45.0,2026-12-17T04:16:46.656000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:16:46.673000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,6347292,4,1,30312.0,2026-12-17T04:17:17.021000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:17:17.087000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,217408,4,1,23.0,2026-12-17T04:17:17.129000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:17:17.140000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:17:17.182000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,217408,4,1,15743.0,2026-12-17T04:17:32.946000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3759830,4,1,42.0,2026-12-17T04:17:33.052000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:17:33.065000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3759830,4,1,21139.0,2026-12-17T04:17:54.252000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:17:54.319000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,141846,4,1,28.0,2026-12-17T04:17:54.365000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:17:54.380000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:17:54.437000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,141846,4,1,13151.0,2026-12-17T04:18:07.621000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3003565,4,1,83.0,2026-12-17T04:18:07.853000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,282.0,2026-12-17T04:18:08.207000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3003565,4,1,18210.0,2026-12-17T04:18:26.693000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:18:26.772000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,109394,4,1,23.0,2026-12-17T04:18:26.826000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:18:26.841000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,14.0,2026-12-17T04:18:26.933000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,109394,4,1,10527.0,2026-12-17T04:18:37.501000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3929357,4,1,162.0,2026-12-17T04:18:37.831000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:18:37.856000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3929357,4,1,17620.0,2026-12-17T04:18:55.554000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:18:55.625000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,106133,4,1,18.0,2026-12-17T04:18:55.668000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:18:55.680000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:18:55.730000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,106133,4,1,7716.0,2026-12-17T04:19:03.467000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3286615,4,1,30.0,2026-12-17T04:19:03.527000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:19:03.536000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3286615,4,1,20617.0,2026-12-17T04:19:24.183000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,24.0,2026-12-17T04:19:24.345000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,131389,4,1,35.0,2026-12-17T04:19:24.409000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:19:24.448000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,13.0,2026-12-17T04:19:24.537000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,131389,4,1,11744.0,2026-12-17T04:19:36.317000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4925886,4,1,56.0,2026-12-17T04:19:36.446000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,10.0,2026-12-17T04:19:36.467000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4925886,4,1,23809.0,2026-12-17T04:20:00.357000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,11.0,2026-12-17T04:20:00.423000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,150990,4,1,19.0,2026-12-17T04:20:00.461000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:20:00.474000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:20:00.522000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,150990,4,1,11699.0,2026-12-17T04:20:12.241000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,8154776,4,1,70.0,2026-12-17T04:20:12.361000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:20:12.373000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,8154776,4,1,53502.0,2026-12-17T04:21:05.919000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,15.0,2026-12-17T04:21:05.998000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,324117,4,1,32.0,2026-12-17T04:21:06.050000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:21:06.061000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:21:06.110000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,324117,4,1,24417.0,2026-12-17T04:21:30.549000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1453509,4,1,35.0,2026-12-17T04:21:30.647000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:21:30.658000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1453509,4,1,7138.0,2026-12-17T04:21:37.850000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,15.0,2026-12-17T04:21:37.944000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,44560,4,1,24.0,2026-12-17T04:21:37.998000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,11.0,2026-12-17T04:21:38.017000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:21:38.126000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,44560,4,1,3901.0,2026-12-17T04:21:42.051000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3269006,4,1,34.0,2026-12-17T04:21:42.104000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:21:42.118000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3269006,4,1,19274.0,2026-12-17T04:22:01.427000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:22:01.511000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,119899,4,1,20.0,2026-12-17T04:22:01.563000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:22:01.577000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:22:01.644000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,119899,4,1,14171.0,2026-12-17T04:22:15.871000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3852192,4,1,47.0,2026-12-17T04:22:16.007000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:22:16.017000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3852192,4,1,24077.0,2026-12-17T04:22:40.156000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:22:40.228000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,162036,4,1,26.0,2026-12-17T04:22:40.291000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:22:40.306000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,10.0,2026-12-17T04:22:40.361000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,162036,4,1,11846.0,2026-12-17T04:22:52.249000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4574580,4,1,45.0,2026-12-17T04:22:52.356000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:22:52.371000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4574580,4,1,18601.0,2026-12-17T04:23:11.018000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,13.0,2026-12-17T04:23:11.084000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,135055,4,1,18.0,2026-12-17T04:23:11.123000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:23:11.134000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,11.0,2026-12-17T04:23:11.181000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,135055,4,1,11542.0,2026-12-17T04:23:22.762000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3013463,4,1,45.0,2026-12-17T04:23:22.866000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:23:22.877000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3013463,4,1,15169.0,2026-12-17T04:23:38.093000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:23:38.154000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,101585,4,1,20.0,2026-12-17T04:23:38.209000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:23:38.221000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:23:38.269000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,101585,4,1,8903.0,2026-12-17T04:23:47.210000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4930041,4,1,44.0,2026-12-17T04:23:47.314000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:23:47.329000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4930041,4,1,30028.0,2026-12-17T04:24:17.391000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:24:17.453000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,162908,4,1,20.0,2026-12-17T04:24:17.495000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:24:17.507000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:24:17.545000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,162908,4,1,12739.0,2026-12-17T04:24:30.312000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1765196,4,1,43.0,2026-12-17T04:24:30.429000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:24:30.446000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1765196,4,1,18666.0,2026-12-17T04:24:49.155000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:24:49.215000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,73380,4,1,17.0,2026-12-17T04:24:49.260000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:24:49.272000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:24:49.325000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,73380,4,1,10940.0,2026-12-17T04:25:00.300000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,6861206,4,1,103.0,2026-12-17T04:25:00.493000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:25:00.512000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,6861206,4,1,49713.0,2026-12-17T04:25:50.362000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,74.0,2026-12-17T04:25:50.649000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,279910,4,1,59.0,2026-12-17T04:25:50.779000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,11.0,2026-12-17T04:25:50.803000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,18.0,2026-12-17T04:25:51.013000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,279910,4,1,32165.0,2026-12-17T04:26:23.232000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,2779299,4,1,49.0,2026-12-17T04:26:23.376000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,16.0,2026-12-17T04:26:23.414000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,2779299,4,1,16427.0,2026-12-17T04:26:39.914000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:26:40.004000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,99225,4,1,30.0,2026-12-17T04:26:40.064000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,10.0,2026-12-17T04:26:40.081000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:26:40.135000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,99225,4,1,10729.0,2026-12-17T04:26:50.950000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4192441,4,1,27.0,2026-12-17T04:26:51.006000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:26:51.017000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,4192441,4,1,17612.0,2026-12-17T04:27:08.654000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:27:08.682000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,146544,4,1,19.0,2026-12-17T04:27:08.721000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:27:08.739000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,2.0,2026-12-17T04:27:08.764000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,146544,4,1,10750.0,2026-12-17T04:27:19.525000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,13197002,4,1,81.0,2026-12-17T04:27:19.629000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:27:19.637000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,13197002,4,1,64453.99999999999,2026-12-17T04:28:24.126000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,19.0,2026-12-17T04:28:24.179000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,445565,4,1,33.0,2026-12-17T04:28:24.233000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:28:24.246000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:28:24.282000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,445565,4,1,31464.0,2026-12-17T04:28:55.758000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,799925,4,1,20.0,2026-12-17T04:28:55.808000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:28:55.817000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,799925,4,1,4013.0,2026-12-17T04:28:59.863000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,2.0,2026-12-17T04:28:59.879000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,29476,4,1,7.0,2026-12-17T04:28:59.897000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,2.0,2026-12-17T04:28:59.903000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:28:59.924000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,29476,4,1,2052.0,2026-12-17T04:29:01.986000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1176957,4,1,13.0,2026-12-17T04:29:02.019000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:29:02.028000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1176957,4,1,6225.0,2026-12-17T04:29:08.287000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:29:08.315000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,43885,4,1,18.0,2026-12-17T04:29:08.351000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:29:08.360000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:29:08.393000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,43885,4,1,4819.0,2026-12-17T04:29:13.236000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1229395,4,1,14.0,2026-12-17T04:29:13.270000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:29:13.277000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1229395,4,1,7211.0,2026-12-17T04:29:20.515000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:29:20.543000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,46560,4,1,12.0,2026-12-17T04:29:20.584000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:29:20.593000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:29:20.626000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,46560,4,1,3976.0,2026-12-17T04:29:24.616000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,2470442,4,1,25.0,2026-12-17T04:29:24.669000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:29:24.679000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,2470442,4,1,26516.0,2026-12-17T04:29:51.228000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:29:51.259000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,92541,4,1,15.0,2026-12-17T04:29:51.289000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:29:51.297000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:29:51.333000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,92541,4,1,9681.000000000002,2026-12-17T04:30:01.033000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,139982,4,1,23.0,2026-12-17T04:30:01.108000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:30:01.124000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,139982,4,1,1659.0,2026-12-17T04:30:02.852000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:30:02.887000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,5613,4,1,9.0,2026-12-17T04:30:02.915000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:30:02.926000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,12.0,2026-12-17T04:30:02.987000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,5613,4,1,803.0,2026-12-17T04:30:04.094000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3019727,4,1,44.0,2026-12-17T04:30:04.166000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:30:04.178000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3019727,4,1,24854.0,2026-12-17T04:30:29.070000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:30:29.110000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,124654,4,1,15.0,2026-12-17T04:30:29.157000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:30:29.165000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:30:29.208000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,124654,4,1,17256.0,2026-12-17T04:30:46.477000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,261521,4,1,35.0,2026-12-17T04:30:46.573000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:30:46.591000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,261521,4,1,2667.0,2026-12-17T04:30:49.323000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,10.0,2026-12-17T04:30:49.369000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,10215,4,1,17.0,2026-12-17T04:30:49.418000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:30:49.434000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,10.0,2026-12-17T04:30:49.491000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,10215,4,1,1105.0,2026-12-17T04:30:50.630000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,191296,4,1,13.0,2026-12-17T04:30:50.672000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:30:50.682000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,191296,4,1,1530.0,2026-12-17T04:30:52.243000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:30:52.265000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,8467,4,1,8.0,2026-12-17T04:30:52.289000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:30:52.307000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,2.0,2026-12-17T04:30:52.336000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,8467,4,1,800.0,2026-12-17T04:30:53.150000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,212975,4,1,16.0,2026-12-17T04:30:53.212000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:30:53.225000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,212975,4,1,2214.0,2026-12-17T04:30:55.477000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:30:55.519000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,9185,4,1,23.0,2026-12-17T04:30:55.561000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:30:55.574000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:30:55.620000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,9185,4,1,791.0,2026-12-17T04:30:56.437000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,962973,4,1,15.0,2026-12-17T04:30:56.469000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:30:56.477000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,962973,4,1,4737.0,2026-12-17T04:31:01.239000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,2.0,2026-12-17T04:31:01.256000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,30516,4,1,15.0,2026-12-17T04:31:01.286000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:31:01.294000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:31:01.324000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,30516,4,1,2389.0000000000005,2026-12-17T04:31:03.726000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,104030,4,1,11.0,2026-12-17T04:31:03.757000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:31:03.765000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,104030,4,1,681.0,2026-12-17T04:31:04.478000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:31:04.503000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3802,4,1,6.0,2026-12-17T04:31:04.530000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:31:04.539000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:31:04.570000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3802,4,1,358.0,2026-12-17T04:31:04.947000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,232147,4,1,15.0,2026-12-17T04:31:04.986000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:31:04.997000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,232147,4,1,1515.0000000000002,2026-12-17T04:31:06.552000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,3.0,2026-12-17T04:31:06.579000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,8464,4,1,11.0,2026-12-17T04:31:06.610000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:31:06.621000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:31:06.656000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,8464,4,1,743.0,2026-12-17T04:31:07.418000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3764357,4,1,22.0,2026-12-17T04:31:07.457000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:31:07.466000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,3764357,4,1,13679.0,2026-12-17T04:31:21.173000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,72467,4,1,16.0,2026-12-17T04:31:21.247000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:31:21.257000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,72467,4,1,6034.0,2026-12-17T04:31:27.338000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:31:27.469000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,4.0,2026-12-17T04:31:27.470000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,21785531,4,1,7987.0,2026-12-17T04:31:35.458000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,374.0,2026-12-17T04:31:35.851000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:31:35.865000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,1668296,4,1,3219.0,2026-12-17T04:31:39.261000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,20.0,2026-12-17T04:31:39.321000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:31:39.397000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,21785531,4,1,9682.0,2026-12-17T04:31:49.077000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,1718.0,2026-12-17T04:31:50.820000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,536.0,2026-12-17T04:31:51.372000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,9.0,2026-12-17T04:31:51.396000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,284.0,2026-12-17T04:31:51.723000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,43173,4,1,35.0,2026-12-17T04:31:51.790000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,14.0,2026-12-17T04:31:51.819000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,43077,4,1,121.0,2026-12-17T04:31:52.009000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,11.0,2026-12-17T04:31:52.034000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,132.0,2026-12-17T04:31:52.195000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,43173,4,1,108.0,2026-12-17T04:31:52.344000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,72.0,2026-12-17T04:31:52.433000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:31:52.450000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,206.0,2026-12-17T04:31:52.704000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:31:52.721000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,5280,4,1,137.0,2026-12-17T04:31:52.916000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,13.0,2026-12-17T04:31:52.942000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,187.0,2026-12-17T04:31:53.170000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,31.0,2026-12-17T04:31:53.221000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:31:53.234000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,212.0,2026-12-17T04:31:53.470000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:31:53.488000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,109945,4,1,194.0,2026-12-17T04:31:53.720000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:31:53.734000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,302.0,2026-12-17T04:31:54.063000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,87.0,2026-12-17T04:31:54.160000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:31:54.174000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,144977065,4,1,618.0,2026-12-17T04:31:54.867000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:31:54.882000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,10207186,4,1,16660.0,2026-12-17T04:32:11.644000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,32.0,2026-12-17T04:32:11.720000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,144977065,4,1,12401.0,2026-12-17T04:32:24.247000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5627.0,2026-12-17T04:32:29.909000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,22.0,2026-12-17T04:32:29.996000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,8.0,2026-12-17T04:32:30.130000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,5200764,4,1,529.0,2026-12-17T04:32:30.683000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,5.0,2026-12-17T04:32:30.695000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,5200764,4,1,8667.0,2026-12-17T04:32:39.443000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,18.0,2026-12-17T04:32:39.482000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,10.0,2026-12-17T04:32:39.537000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,5200764,4,1,9902.0,2026-12-17T04:32:49.492000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,2356.0,2026-12-17T04:32:51.863000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,16.0,2026-12-17T04:32:51.894000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,7.0,2026-12-17T04:32:52.389000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,6.0,2026-12-17T04:32:52.385000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,21785531,4,1,8704.0,2026-12-17T04:33:01.105000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,21785531,4,1,3482.0,2026-12-17T04:32:55.902000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,172.0,2026-12-17T04:32:56.152000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,513.0,2026-12-17T04:33:01.630000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,144977065,4,1,2857.0,2026-12-17T04:33:05.342000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,0,4,1,34.0,2026-12-17T04:33:05.399000+00:00
+E4 preparación,Spark,Paso 21 · RF-17 carga completa y verificación de Cassandra,144977065,4,1,4730.0,2026-12-17T04:33:10.154000+00:00
+E4 preparación,Spark,Paso 24 · H2 prueba de Page y bootstrap,43173,4,1,45.0,2026-12-17T04:35:35.304000+00:00
+E4 preparación,Spark,Paso 24 · H2 prueba de Page y bootstrap,375314,4,1,212.0,2026-12-17T04:35:35.475000+00:00
+E4 preparación,Spark,Paso 24 · H2 prueba de Page y bootstrap,0,4,1,116.0,2026-12-17T04:35:35.603000+00:00
+E4 preparación,Spark,"Paso 25 · H1 bootstrap, zonas y control de P2",43173,4,1,14.0,2026-12-17T04:35:39.501000+00:00

@@ -1,0 +1,592 @@
+job_id,etapa,descripcion,inicio,fin,segundos,registros_leidos,registros_escritos
+0,sin paso,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:26:47.365000+00:00,2026-12-17T03:26:48.101000+00:00,0.736,0,0
+1,sin paso,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:26:48.118000+00:00,2026-12-17T03:26:48.231000+00:00,0.113,0,0
+2,sin paso,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:26:48.246000+00:00,2026-12-17T03:26:48.326000+00:00,0.08,0,0
+3,sin paso,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:26:48.394000+00:00,2026-12-17T03:26:48.485000+00:00,0.091,0,0
+4,Configuración · silver,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2723842206.py:9,2026-12-17T03:26:49.202000+00:00,2026-12-17T03:26:54.342000+00:00,5.14,193772539,0
+5,Configuración · silver,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2723842206.py:9,2026-12-17T03:26:54.368000+00:00,2026-12-17T03:26:54.412000+00:00,0.044,0,0
+6,Configuración · DIVIPOL,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/769258117.py:38,2026-12-17T03:26:55.099000+00:00,2026-12-17T03:26:55.370000+00:00,0.271,14430,0
+7,Configuración · DIVIPOL,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/769258117.py:38,2026-12-17T03:26:55.421000+00:00,2026-12-17T03:26:55.548000+00:00,0.127,14438,0
+8,Paso 1 · Registros en cuarentena,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:26:55.584000+00:00,2026-12-17T03:26:55.594000+00:00,0.01,0,0
+9,Paso 1 · Registros en cuarentena,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/979422562.py:5,2026-12-17T03:26:55.636000+00:00,2026-12-17T03:26:55.656000+00:00,0.02,0,0
+10,Paso 1 · Registros en cuarentena,,2026-12-17T03:26:55.664000+00:00,2026-12-17T03:26:55.664000+00:00,0.0,0,0
+11,Paso 2 · Alcance: corporaciones y circunscripciones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2723842206.py:9,2026-12-17T03:26:55.723000+00:00,2026-12-17T03:27:00.828000+00:00,5.105,193772539,0
+12,Paso 2 · Alcance: corporaciones y circunscripciones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2723842206.py:9,2026-12-17T03:27:00.840000+00:00,2026-12-17T03:27:00.850000+00:00,0.01,0,0
+13,Paso 3 · Formato de las llaves,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2573041585.py:14,2026-12-17T03:27:00.949000+00:00,2026-12-17T03:27:39.501000+00:00,38.552,193772539,0
+14,Paso 3 · Formato de las llaves,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2573041585.py:14,2026-12-17T03:27:39.515000+00:00,2026-12-17T03:27:39.523000+00:00,0.008,0,0
+15,Paso 4 · Duplicados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2017318762.py:13,2026-12-17T03:27:39.674000+00:00,2026-12-17T03:30:20.985000+00:00,161.311,193772539,0
+16,Paso 4 · Duplicados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2017318762.py:13,2026-12-17T03:30:21.025000+00:00,2026-12-17T03:32:38.016000+00:00,136.991,0,0
+17,Paso 4 · Duplicados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2017318762.py:13,2026-12-17T03:32:38.037000+00:00,2026-12-17T03:33:56.175000+00:00,78.138,0,0
+18,Paso 4 · Duplicados,,2026-12-17T03:33:56.181000+00:00,2026-12-17T03:33:56.181000+00:00,0.0,0,0
+19,Paso 5 · El mismo candidato con otro código de partido,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/3016128209.py:5,2026-12-17T03:33:56.330000+00:00,2026-12-17T03:34:55.352000+00:00,59.022,193772539,0
+20,Paso 5 · El mismo candidato con otro código de partido,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/3016128209.py:5,2026-12-17T03:34:55.361000+00:00,2026-12-17T03:34:55.388000+00:00,0.027,0,0
+21,Paso 6 · Tipo de opción y candidatos retirados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2941243892.py:10,2026-12-17T03:34:55.466000+00:00,2026-12-17T03:35:05.925000+00:00,10.459,193772539,0
+22,Paso 6 · Tipo de opción y candidatos retirados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2941243892.py:10,2026-12-17T03:35:05.932000+00:00,2026-12-17T03:35:05.939000+00:00,0.007,0,0
+23,Paso 6 · Tipo de opción y candidatos retirados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2941243892.py:17,2026-12-17T03:35:05.979000+00:00,2026-12-17T03:35:07.319000+00:00,1.34,165555352,0
+24,Paso 6 · Tipo de opción y candidatos retirados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2941243892.py:17,2026-12-17T03:35:07.331000+00:00,2026-12-17T03:35:07.349000+00:00,0.018,0,0
+25,Paso 6 · Tipo de opción y candidatos retirados,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2941243892.py:17,2026-12-17T03:35:07.356000+00:00,2026-12-17T03:35:07.364000+00:00,0.008,0,0
+26,Paso 7 · Código DANE faltante,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/332295715.py:19,2026-12-17T03:35:07.460000+00:00,2026-12-17T03:35:08.522000+00:00,1.062,33216600,0
+27,Paso 7 · Código DANE faltante,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/332295715.py:19,2026-12-17T03:35:08.529000+00:00,2026-12-17T03:35:08.536000+00:00,0.007,0,0
+28,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:35:09.101000+00:00,2026-12-17T03:35:09.106000+00:00,0.005,0,0
+29,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:35:09.135000+00:00,2026-12-17T03:36:58.839000+00:00,109.704,193772539,0
+30,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:36:58.887000+00:00,2026-12-17T03:39:41.478000+00:00,162.591,0,193772539
+31,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:39:41.546000+00:00,2026-12-17T03:39:41.600000+00:00,0.054,0,0
+32,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:39:41.612000+00:00,2026-12-17T03:39:41.669000+00:00,0.057,0,0
+33,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:39:41.685000+00:00,2026-12-17T03:39:41.744000+00:00,0.059,0,0
+34,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:39:41.772000+00:00,2026-12-17T03:39:41.786000+00:00,0.014,0,0
+35,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:39:41.883000+00:00,2026-12-17T03:42:31.393000+00:00,169.51,193772539,193772539
+36,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:31.451000+00:00,2026-12-17T03:42:31.517000+00:00,0.066,0,0
+37,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:31.564000+00:00,2026-12-17T03:42:31.619000+00:00,0.055,0,0
+38,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:31.630000+00:00,2026-12-17T03:42:31.682000+00:00,0.052,0,0
+39,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:31.694000+00:00,2026-12-17T03:42:31.739000+00:00,0.045,0,0
+40,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:31.758000+00:00,2026-12-17T03:42:31.768000+00:00,0.01,0,0
+41,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:31.783000+00:00,2026-12-17T03:42:31.791000+00:00,0.008,0,0
+42,Paso 8 · Aplicación de las reglas y escritura de la tabla limpia,take at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/1562599731.py:50,2026-12-17T03:42:31.816000+00:00,2026-12-17T03:42:31.823000+00:00,0.007,0,0
+43,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:32.136000+00:00,2026-12-17T03:42:44.554000+00:00,12.418,193772539,0
+44,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:42:32.139000+00:00,2026-12-17T03:42:36.820000+00:00,4.681,0,0
+45,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:42:32.166000+00:00,2026-12-17T03:42:36.895000+00:00,4.729,0,0
+46,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:44.571000+00:00,2026-12-17T03:42:44.764000+00:00,0.193,0,0
+47,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:44.790000+00:00,2026-12-17T03:42:44.994000+00:00,0.204,0,375314
+48,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:45.020000+00:00,2026-12-17T03:42:45.029000+00:00,0.009,0,0
+49,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2476218547.py:27,2026-12-17T03:42:45.062000+00:00,2026-12-17T03:42:45.145000+00:00,0.083,375314,0
+50,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2476218547.py:27,2026-12-17T03:42:45.154000+00:00,2026-12-17T03:42:45.173000+00:00,0.019,0,0
+51,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2476218547.py:27,2026-12-17T03:42:45.180000+00:00,2026-12-17T03:42:45.199000+00:00,0.019,0,0
+52,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2476218547.py:33,2026-12-17T03:42:45.236000+00:00,2026-12-17T03:42:45.322000+00:00,0.086,375314,0
+53,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2476218547.py:33,2026-12-17T03:42:45.330000+00:00,2026-12-17T03:42:45.337000+00:00,0.007,0,0
+54,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2476218547.py:39,2026-12-17T03:42:45.367000+00:00,2026-12-17T03:42:45.396000+00:00,0.029,253294,0
+55,Paso 9 · Datos faltantes: mesas en un solo conteo y referencias al DIVIPOL,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2476218547.py:39,2026-12-17T03:42:45.401000+00:00,2026-12-17T03:42:45.406000+00:00,0.005,0,0
+56,Paso 10 · Valores atípicos en la participación por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/74443058.py:3,2026-12-17T03:42:45.481000+00:00,2026-12-17T03:42:56.509000+00:00,11.028,193772539,0
+57,Paso 10 · Valores atípicos en la participación por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/74443058.py:3,2026-12-17T03:42:56.515000+00:00,2026-12-17T03:42:56.588000+00:00,0.073,0,0
+58,Paso 10 · Valores atípicos en la participación por puesto,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:57.099000+00:00,2026-12-17T03:42:57.696000+00:00,0.597,0,86471
+59,Paso 11 · Puestos comparables entre elecciones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:57.907000+00:00,2026-12-17T03:42:58.043000+00:00,0.136,0,14445
+60,Paso 12 · Conteos pareados para P2,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:42:58.190000+00:00,2026-12-17T03:42:58.307000+00:00,0.117,375314,0
+61,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:58.193000+00:00,2026-12-17T03:43:06.782000+00:00,8.589,82627031,0
+62,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:42:58.209000+00:00,2026-12-17T03:43:11.901000+00:00,13.692,192678102,0
+63,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:11.928000+00:00,2026-12-17T03:43:22.098000+00:00,10.17,0,0
+64,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:22.164000+00:00,2026-12-17T03:43:27.816000+00:00,5.652,0,10343540
+65,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:27.855000+00:00,2026-12-17T03:43:27.901000+00:00,0.046,0,0
+66,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:27.912000+00:00,2026-12-17T03:43:27.958000+00:00,0.046,0,0
+67,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:27.970000+00:00,2026-12-17T03:43:28.021000+00:00,0.051,0,0
+68,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:28.041000+00:00,2026-12-17T03:43:28.050000+00:00,0.009,0,0
+69,Paso 12 · Conteos pareados para P2,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2061319192.py:23,2026-12-17T03:43:28.082000+00:00,2026-12-17T03:43:28.490000+00:00,0.408,10343540,0
+70,Paso 12 · Conteos pareados para P2,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2061319192.py:23,2026-12-17T03:43:28.494000+00:00,2026-12-17T03:43:28.498000+00:00,0.004,0,0
+71,Paso 12 · Conteos pareados para P2,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2061319192.py:33,2026-12-17T03:43:28.544000+00:00,2026-12-17T03:43:30.285000+00:00,1.741,10343540,0
+72,Paso 12 · Conteos pareados para P2,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2061319192.py:33,2026-12-17T03:43:30.292000+00:00,2026-12-17T03:43:30.405000+00:00,0.113,0,0
+73,Paso 12 · Conteos pareados para P2,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:43:30.489000+00:00,2026-12-17T03:43:30.491000+00:00,0.002,0,0
+74,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:30.493000+00:00,2026-12-17T03:43:30.686000+00:00,0.193,375314,0
+75,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:30.506000+00:00,2026-12-17T03:43:32.425000+00:00,1.919,10343540,0
+76,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:32.452000+00:00,2026-12-17T03:43:33.232000+00:00,0.78,0,375314
+77,Paso 12 · Conteos pareados para P2,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:33.266000+00:00,2026-12-17T03:43:33.276000+00:00,0.01,0,0
+78,Paso 13 · Conciliación y bitácora,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2723842206.py:9,2026-12-17T03:43:33.359000+00:00,2026-12-17T03:43:37.318000+00:00,3.959,193772539,0
+79,Paso 13 · Conciliación y bitácora,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2723842206.py:9,2026-12-17T03:43:37.323000+00:00,2026-12-17T03:43:37.329000+00:00,0.006,0,0
+80,Paso 13 · Conciliación y bitácora,take at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/62278014.py:4,2026-12-17T03:43:37.342000+00:00,2026-12-17T03:43:37.345000+00:00,0.003,0,0
+81,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:37.564000+00:00,2026-12-17T03:44:44.149000+00:00,66.585,193772539,0
+82,Paso 14 · Gold común: resultados por puesto y dimensiones,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:43:37.565000+00:00,2026-12-17T03:43:58.961000+00:00,21.396,0,0
+83,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:43:37.577000+00:00,2026-12-17T03:45:29.279000+00:00,111.702,193772539,0
+84,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:44:44.168000+00:00,2026-12-17T03:45:18.995000+00:00,34.827,0,0
+85,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:45:29.294000+00:00,2026-12-17T03:45:38.358000+00:00,9.064,0,0
+86,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:45:38.386000+00:00,2026-12-17T03:45:47.001000+00:00,8.615,0,0
+87,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:45:47.068000+00:00,2026-12-17T03:46:09.971000+00:00,22.903,0,22952028
+88,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:10.008000+00:00,2026-12-17T03:46:10.016000+00:00,0.008,0,0
+89,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/1214155011.py:15,2026-12-17T03:46:10.038000+00:00,2026-12-17T03:46:14.527000+00:00,4.489,188933323,0
+90,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/1214155011.py:15,2026-12-17T03:46:14.534000+00:00,2026-12-17T03:46:14.544000+00:00,0.01,0,0
+91,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:14.723000+00:00,2026-12-17T03:46:14.868000+00:00,0.145,0,14445
+92,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:14.934000+00:00,2026-12-17T03:46:15.019000+00:00,0.085,0,14445
+93,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4215861979.py:11,2026-12-17T03:46:15.103000+00:00,2026-12-17T03:46:30.282000+00:00,15.179,22952028,0
+94,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4215861979.py:11,2026-12-17T03:46:30.289000+00:00,2026-12-17T03:46:30.324000+00:00,0.035,0,0
+95,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4215861979.py:16,2026-12-17T03:46:30.354000+00:00,2026-12-17T03:46:30.362000+00:00,0.008,347,0
+96,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4215861979.py:18,2026-12-17T03:46:30.389000+00:00,2026-12-17T03:46:30.412000+00:00,0.023,3617,0
+97,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4215861979.py:16,2026-12-17T03:46:30.433000+00:00,2026-12-17T03:46:30.437000+00:00,0.004,13,0
+98,Paso 14 · Gold común: resultados por puesto y dimensiones,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4215861979.py:18,2026-12-17T03:46:30.462000+00:00,2026-12-17T03:46:30.466000+00:00,0.004,13,0
+99,Paso 14 · Gold común: resultados por puesto y dimensiones,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:30.544000+00:00,2026-12-17T03:46:30.645000+00:00,0.101,0,10201
+100,Paso 15 · Correcciones por puesto,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:30.743000+00:00,2026-12-17T03:46:30.954000+00:00,0.211,375314,0
+101,Paso 15 · Correcciones por puesto,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:30.756000+00:00,2026-12-17T03:46:32.306000+00:00,1.55,10343540,0
+102,Paso 15 · Correcciones por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:46:32.314000+00:00,2026-12-17T03:46:32.371000+00:00,0.057,0,0
+103,Paso 15 · Correcciones por puesto,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:32.419000+00:00,2026-12-17T03:46:32.523000+00:00,0.104,0,43173
+104,Paso 15 · Correcciones por puesto,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:32.546000+00:00,2026-12-17T03:46:32.555000+00:00,0.009,0,0
+105,Paso 15 · Correcciones por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2901692557.py:17,2026-12-17T03:46:32.592000+00:00,2026-12-17T03:46:32.736000+00:00,0.144,43173,0
+106,Paso 15 · Correcciones por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2901692557.py:17,2026-12-17T03:46:32.739000+00:00,2026-12-17T03:46:32.791000+00:00,0.052,0,0
+107,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/564501769.py:7,2026-12-17T03:46:34.683000+00:00,2026-12-17T03:46:37.255000+00:00,2.572,16207454,0
+108,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/564501769.py:7,2026-12-17T03:46:37.271000+00:00,2026-12-17T03:46:37.379000+00:00,0.108,0,0
+109,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/564501769.py:9,2026-12-17T03:46:37.459000+00:00,2026-12-17T03:46:37.607000+00:00,0.148,420000,0
+110,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/564501769.py:9,2026-12-17T03:46:37.621000+00:00,2026-12-17T03:46:37.665000+00:00,0.044,0,0
+111,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:37.895000+00:00,2026-12-17T03:46:37.976000+00:00,0.081,0,5280
+112,Paso 16 · Afinidad Senado–Presidencia y desvíos por puesto,parquet at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:38.422000+00:00,2026-12-17T03:46:38.567000+00:00,0.145,0,109945
+113,Paso 17 · Carga en MongoDB: un documento por puesto,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:39.194000+00:00,2026-12-17T03:46:58.086000+00:00,18.892,22952028,0
+114,Paso 17 · Carga en MongoDB: un documento por puesto,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:46:58.096000+00:00,2026-12-17T03:47:03.016000+00:00,4.92,0,0
+115,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:03.033000+00:00,2026-12-17T03:47:03.072000+00:00,0.039,0,0
+116,Paso 17 · Carga en MongoDB: un documento por puesto,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:03.089000+00:00,2026-12-17T03:47:03.206000+00:00,0.117,0,0
+117,Paso 17 · Carga en MongoDB: un documento por puesto,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:03.215000+00:00,2026-12-17T03:47:03.221000+00:00,0.006,0,0
+118,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:03.628000+00:00,2026-12-17T03:47:03.709000+00:00,0.081,0,0
+119,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:03.630000+00:00,2026-12-17T03:47:03.817000+00:00,0.187,0,0
+120,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:03.646000+00:00,2026-12-17T03:47:23.735000+00:00,20.089,22952028,0
+121,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:03.670000+00:00,2026-12-17T03:47:07.268000+00:00,3.598,21785531,0
+122,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:03.685000+00:00,2026-12-17T03:47:05.970000+00:00,2.285,43173,0
+123,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:03.688000+00:00,2026-12-17T03:47:06.593000+00:00,2.9050000000000002,0,0
+124,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:03.830000+00:00,2026-12-17T03:47:06.609000+00:00,2.779,0,0
+125,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:05.981000+00:00,2026-12-17T03:47:06.732000+00:00,0.751,0,0
+126,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:06.606000+00:00,2026-12-17T03:47:06.832000+00:00,0.226,0,0
+127,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:07.283000+00:00,2026-12-17T03:47:07.339000+00:00,0.056,0,0
+128,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:23.744000+00:00,2026-12-17T03:47:30.187000+00:00,6.443,0,0
+129,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:30.192000+00:00,2026-12-17T03:47:31.615000+00:00,1.423,0,0
+130,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:31.623000+00:00,2026-12-17T03:47:32.130000+00:00,0.507,0,0
+131,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:32.160000+00:00,2026-12-17T03:47:32.315000+00:00,0.155,0,0
+132,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:32.323000+00:00,2026-12-17T03:47:32.744000+00:00,0.421,0,0
+133,Paso 17 · Carga en MongoDB: un documento por puesto,runJob at PythonRDD.scala:181,2026-12-17T03:47:32.770000+00:00,2026-12-17T03:47:33.299000+00:00,0.529,0,0
+134,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:33.507000+00:00,2026-12-17T03:47:33.639000+00:00,0.132,0,0
+135,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:33.508000+00:00,2026-12-17T03:47:33.720000+00:00,0.212,0,0
+136,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:33.517000+00:00,2026-12-17T03:47:54.179000+00:00,20.662,22952028,0
+137,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:33.528000+00:00,2026-12-17T03:47:36.413000+00:00,2.885,21785531,0
+138,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:33.539000+00:00,2026-12-17T03:47:35.030000+00:00,1.491,43173,0
+139,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:33.541000+00:00,2026-12-17T03:47:35.528000+00:00,1.987,0,0
+140,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:33.648000+00:00,2026-12-17T03:47:35.541000+00:00,1.893,0,0
+141,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:35.040000+00:00,2026-12-17T03:47:35.587000+00:00,0.547,0,0
+142,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:35.539000+00:00,2026-12-17T03:47:35.640000+00:00,0.101,0,0
+143,Paso 17 · Carga en MongoDB: un documento por puesto,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:47:36.426000+00:00,2026-12-17T03:47:36.467000+00:00,0.041,0,0
+144,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:47:54.186000+00:00,2026-12-17T03:48:04.934000+00:00,10.748,0,0
+145,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:04.940000+00:00,2026-12-17T03:48:06.446000+00:00,1.506,0,0
+146,Paso 17 · Carga en MongoDB: un documento por puesto,toJavaRDD at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:06.452000+00:00,2026-12-17T03:48:07.054000+00:00,0.602,0,0
+147,Paso 17 · Carga en MongoDB: un documento por puesto,toLocalIterator at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/3850506833.py:18,2026-12-17T03:48:07.157000+00:00,2026-12-17T03:48:08.048000+00:00,0.891,0,0
+148,Paso 17 · Carga en MongoDB: un documento por puesto,toLocalIterator at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/3850506833.py:18,2026-12-17T03:48:09.170000+00:00,2026-12-17T03:48:09.731000+00:00,0.561,0,0
+149,Paso 17 · Carga en MongoDB: un documento por puesto,toLocalIterator at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/3850506833.py:18,2026-12-17T03:48:10.657000+00:00,2026-12-17T03:48:11.135000+00:00,0.478,0,0
+150,Paso 17 · Carga en MongoDB: un documento por puesto,toLocalIterator at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/3850506833.py:18,2026-12-17T03:48:11.826000+00:00,2026-12-17T03:48:12.290000+00:00,0.464,0,0
+151,Paso 17 · Carga en MongoDB: un documento por puesto,toLocalIterator at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/3850506833.py:18,2026-12-17T03:48:13.011000+00:00,2026-12-17T03:48:13.533000+00:00,0.522,0,0
+152,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:21.682000+00:00,2026-12-17T03:48:21.686000+00:00,0.004,0,0
+153,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:21.683000+00:00,2026-12-17T03:48:21.686000+00:00,0.003,0,0
+154,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:21.695000+00:00,2026-12-17T03:48:27.468000+00:00,5.773,21785531,0
+155,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:27.486000+00:00,2026-12-17T03:48:28.113000+00:00,0.627,0,0
+156,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:28.121000+00:00,2026-12-17T03:48:28.127000+00:00,0.006,0,0
+157,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:28.143000+00:00,2026-12-17T03:48:28.246000+00:00,0.103,0,0
+158,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:28.271000+00:00,2026-12-17T03:48:28.294000+00:00,0.023,43173,0
+159,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:28.299000+00:00,2026-12-17T03:48:28.302000+00:00,0.003,0,0
+160,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:28.313000+00:00,2026-12-17T03:48:28.416000+00:00,0.103,0,0
+161,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:28.425000+00:00,2026-12-17T03:48:28.431000+00:00,0.006,0,0
+162,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:28.445000+00:00,2026-12-17T03:48:28.583000+00:00,0.138,0,0
+163,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:28.589000+00:00,2026-12-17T03:48:28.592000+00:00,0.003,0,0
+164,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:30.864000+00:00,2026-12-17T03:48:30.877000+00:00,0.013,0,0
+165,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:30.865000+00:00,2026-12-17T03:48:30.878000+00:00,0.013,0,0
+166,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:30.878000+00:00,2026-12-17T03:48:35.107000+00:00,4.229,21785531,0
+167,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:35.118000+00:00,2026-12-17T03:48:35.678000+00:00,0.56,0,0
+168,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:35.683000+00:00,2026-12-17T03:48:35.687000+00:00,0.004,0,0
+169,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:36.620000+00:00,2026-12-17T03:48:36.625000+00:00,0.005,0,0
+170,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:36.621000+00:00,2026-12-17T03:48:36.626000+00:00,0.005,0,0
+171,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:36.633000+00:00,2026-12-17T03:48:41.676000+00:00,5.043,21785531,0
+172,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:41.684000+00:00,2026-12-17T03:48:41.970000+00:00,0.286,0,0
+173,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:41.997000+00:00,2026-12-17T03:48:56.283000+00:00,14.286,0,0
+174,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:56.339000+00:00,2026-12-17T03:48:56.453000+00:00,0.114,0,0
+175,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:56.481000+00:00,2026-12-17T03:48:56.518000+00:00,0.037,43173,0
+176,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:56.524000+00:00,2026-12-17T03:48:56.535000+00:00,0.011,0,0
+177,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:48:56.586000+00:00,2026-12-17T03:48:56.758000+00:00,0.172,0,0
+178,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:56.785000+00:00,2026-12-17T03:48:56.981000+00:00,0.196,43173,0
+179,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:56.992000+00:00,2026-12-17T03:48:57.099000+00:00,0.107,0,0
+180,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:57.105000+00:00,2026-12-17T03:48:57.109000+00:00,0.004,0,0
+181,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:57.127000+00:00,2026-12-17T03:48:57.257000+00:00,0.13,0,0
+182,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:57.267000+00:00,2026-12-17T03:48:57.410000+00:00,0.143,0,0
+183,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:57.416000+00:00,2026-12-17T03:48:57.420000+00:00,0.004,0,0
+184,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:57.437000+00:00,2026-12-17T03:48:58.237000+00:00,0.8,0,0
+185,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:58.263000+00:00,2026-12-17T03:48:58.577000+00:00,0.314,18707672,0
+186,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:58.582000+00:00,2026-12-17T03:48:58.585000+00:00,0.003,0,0
+187,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:48:58.617000+00:00,2026-12-17T03:49:04.196000+00:00,5.579,18707672,0
+188,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:49:04.277000+00:00,2026-12-17T03:49:04.294000+00:00,0.017,0,0
+189,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:04.315000+00:00,2026-12-17T03:49:04.379000+00:00,0.064,591854,0
+190,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:04.387000+00:00,2026-12-17T03:49:04.392000+00:00,0.005,0,0
+191,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:49:04.431000+00:00,2026-12-17T03:49:04.437000+00:00,0.006,0,0
+192,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:04.460000+00:00,2026-12-17T03:49:27.070000+00:00,22.61,591854,0
+193,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:27.130000+00:00,2026-12-17T03:49:27.308000+00:00,0.178,20858505,0
+194,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:27.315000+00:00,2026-12-17T03:49:27.323000+00:00,0.008,0,0
+195,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:27.372000+00:00,2026-12-17T03:49:38.578000+00:00,11.206,20858505,0
+196,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:49:38.627000+00:00,2026-12-17T03:49:38.637000+00:00,0.01,0,0
+197,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:38.657000+00:00,2026-12-17T03:49:38.711000+00:00,0.054,847446,0
+198,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:49:38.716000+00:00,2026-12-17T03:49:38.720000+00:00,0.004,0,0
+199,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:49:38.758000+00:00,2026-12-17T03:49:38.764000+00:00,0.006,0,0
+201,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:51:28.776000+00:00,2026-12-17T03:51:28.791000+00:00,0.015,0,0
+202,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:51:28.780000+00:00,2026-12-17T03:51:28.792000+00:00,0.012,0,0
+203,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:51:28.782000+00:00,2026-12-17T03:51:33.576000+00:00,4.7940000000000005,21785531,0
+204,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:51:33.581000+00:00,2026-12-17T03:51:33.845000+00:00,0.264,0,0
+205,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:51:33.849000+00:00,2026-12-17T03:51:33.852000+00:00,0.003,0,0
+206,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:51:33.901000+00:00,2026-12-17T03:51:33.911000+00:00,0.01,0,0
+207,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:51:33.905000+00:00,2026-12-17T03:51:33.913000+00:00,0.008,0,0
+208,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:51:33.912000+00:00,2026-12-17T03:51:38.292000+00:00,4.38,21785531,0
+209,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:51:38.297000+00:00,2026-12-17T03:51:38.535000+00:00,0.238,0,0
+210,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:51:38.546000+00:00,2026-12-17T03:52:23.570000+00:00,45.024,0,0
+211,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:52:23.633000+00:00,2026-12-17T03:52:23.777000+00:00,0.144,0,0
+212,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:23.812000+00:00,2026-12-17T03:52:23.839000+00:00,0.027,43173,0
+213,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:23.843000+00:00,2026-12-17T03:52:23.859000+00:00,0.016,0,0
+214,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:52:23.904000+00:00,2026-12-17T03:52:23.995000+00:00,0.091,0,0
+215,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:24.012000+00:00,2026-12-17T03:52:25.581000+00:00,1.569,43173,0
+216,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:25.589000+00:00,2026-12-17T03:52:25.690000+00:00,0.101,0,0
+217,Paso 18 · Carga en Cassandra: una tabla por consulta,count at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:25.695000+00:00,2026-12-17T03:52:25.700000+00:00,0.005,0,0
+218,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:25.717000+00:00,2026-12-17T03:52:26.019000+00:00,0.302,0,0
+219,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:52:26.026000+00:00,2026-12-17T03:52:26.184000+00:00,0.158,0,0
+220,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:52:26.192000+00:00,2026-12-17T03:52:26.197000+00:00,0.005,0,0
+221,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:26.214000+00:00,2026-12-17T03:52:29.207000+00:00,2.993,0,0
+222,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:52:29.230000+00:00,2026-12-17T03:52:29.305000+00:00,0.075,18707672,0
+223,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:52:29.309000+00:00,2026-12-17T03:52:29.312000+00:00,0.003,0,0
+224,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:52:29.339000+00:00,2026-12-17T03:53:31.025000+00:00,61.686,18707672,0
+225,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:53:31.051000+00:00,2026-12-17T03:53:31.064000+00:00,0.013,0,0
+226,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:53:31.081000+00:00,2026-12-17T03:53:31.117000+00:00,0.036,591854,0
+227,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:53:31.122000+00:00,2026-12-17T03:53:31.125000+00:00,0.003,0,0
+228,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:53:31.153000+00:00,2026-12-17T03:53:31.155000+00:00,0.002,0,0
+229,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:53:31.166000+00:00,2026-12-17T03:54:05.497000+00:00,34.331,591854,0
+230,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:54:05.522000+00:00,2026-12-17T03:54:05.620000+00:00,0.098,20858505,0
+231,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:54:05.624000+00:00,2026-12-17T03:54:05.630000+00:00,0.006,0,0
+232,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:54:05.656000+00:00,2026-12-17T03:55:37.515000+00:00,91.859,20858505,0
+233,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:55:37.583000+00:00,2026-12-17T03:55:37.589000+00:00,0.006,0,0
+234,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:55:37.626000+00:00,2026-12-17T03:55:37.695000+00:00,0.069,847446,0
+235,Paso 18 · Carga en Cassandra: una tabla por consulta,count at <unknown>:0,2026-12-17T03:55:37.699000+00:00,2026-12-17T03:55:37.702000+00:00,0.003,0,0
+236,Paso 18 · Carga en Cassandra: una tabla por consulta,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T03:55:37.740000+00:00,2026-12-17T03:55:37.747000+00:00,0.007,0,0
+237,Paso 18 · Carga en Cassandra: una tabla por consulta,save at NativeMethodAccessorImpl.java:0,2026-12-17T03:55:37.770000+00:00,2026-12-17T03:56:25.448000+00:00,47.678,847446,0
+238,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:13:53.631000+00:00,2026-12-17T04:14:15.521000+00:00,21.89,22952028,0
+239,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:14:15.536000+00:00,2026-12-17T04:14:20.843000+00:00,5.307,0,0
+240,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:14:20.865000+00:00,2026-12-17T04:14:20.898000+00:00,0.033,0,0
+241,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:14:20.912000+00:00,2026-12-17T04:14:21.149000+00:00,0.237,0,0
+242,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:36,2026-12-17T04:14:21.604000+00:00,2026-12-17T04:14:22.686000+00:00,1.082,21785531,0
+243,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:36,2026-12-17T04:14:22.693000+00:00,2026-12-17T04:14:22.710000+00:00,0.017,0,0
+244,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:38,2026-12-17T04:14:22.767000+00:00,2026-12-17T04:14:22.856000+00:00,0.089,0,0
+245,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:38,2026-12-17T04:14:22.877000+00:00,2026-12-17T04:14:22.907000+00:00,0.03,43173,0
+246,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:38,2026-12-17T04:14:22.913000+00:00,2026-12-17T04:14:22.922000+00:00,0.009,0,0
+247,Paso 19 · Verificación de las cargas y primera medición de latencia,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:14:22.940000+00:00,2026-12-17T04:14:22.944000+00:00,0.004,0,0
+248,Paso 19 · Verificación de las cargas y primera medición de latencia,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:14:22.941000+00:00,2026-12-17T04:14:22.944000+00:00,0.003,0,0
+249,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:14:22.948000+00:00,2026-12-17T04:14:27.259000+00:00,4.311,21785531,0
+250,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:14:27.264000+00:00,2026-12-17T04:14:27.595000+00:00,0.331,0,0
+251,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:14:27.599000+00:00,2026-12-17T04:14:27.602000+00:00,0.003,0,0
+252,Paso 19 · Verificación de las cargas y primera medición de latencia,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:14:28.346000+00:00,2026-12-17T04:14:28.420000+00:00,0.074,0,0
+253,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:14:28.435000+00:00,2026-12-17T04:14:28.445000+00:00,0.01,43173,0
+254,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:14:28.449000+00:00,2026-12-17T04:14:28.455000+00:00,0.006,0,0
+255,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:14:56.776000+00:00,2026-12-17T04:15:20.097000+00:00,23.321,22952028,0
+256,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:15:20.106000+00:00,2026-12-17T04:15:25.813000+00:00,5.707,0,0
+257,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:15:25.860000+00:00,2026-12-17T04:15:25.881000+00:00,0.021,0,0
+258,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:24,2026-12-17T04:15:25.890000+00:00,2026-12-17T04:15:25.994000+00:00,0.104,0,0
+259,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:36,2026-12-17T04:15:26.415000+00:00,2026-12-17T04:15:27.511000+00:00,1.096,21785531,0
+260,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:36,2026-12-17T04:15:27.515000+00:00,2026-12-17T04:15:27.525000+00:00,0.01,0,0
+261,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:38,2026-12-17T04:15:27.547000+00:00,2026-12-17T04:15:27.621000+00:00,0.074,0,0
+262,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:38,2026-12-17T04:15:27.636000+00:00,2026-12-17T04:15:27.655000+00:00,0.019,43173,0
+263,Paso 19 · Verificación de las cargas y primera medición de latencia,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/4392018.py:38,2026-12-17T04:15:27.659000+00:00,2026-12-17T04:15:27.663000+00:00,0.004,0,0
+264,Paso 19 · Verificación de las cargas y primera medición de latencia,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:15:27.678000+00:00,2026-12-17T04:15:27.681000+00:00,0.003,0,0
+265,Paso 19 · Verificación de las cargas y primera medición de latencia,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:15:27.679000+00:00,2026-12-17T04:15:27.682000+00:00,0.003,0,0
+266,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:15:27.682000+00:00,2026-12-17T04:15:32.262000+00:00,4.58,21785531,0
+267,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:15:32.273000+00:00,2026-12-17T04:15:32.606000+00:00,0.333,0,0
+268,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:15:32.611000+00:00,2026-12-17T04:15:32.617000+00:00,0.006,0,0
+269,Paso 19 · Verificación de las cargas y primera medición de latencia,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:15:33.246000+00:00,2026-12-17T04:15:33.318000+00:00,0.072,0,0
+270,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:15:33.333000+00:00,2026-12-17T04:15:33.344000+00:00,0.011,43173,0
+271,Paso 19 · Verificación de las cargas y primera medición de latencia,count at <unknown>:0,2026-12-17T04:15:33.347000+00:00,2026-12-17T04:15:33.351000+00:00,0.004,0,0
+272,Paso 21 · RF-17 carga completa y verificación de Cassandra,collect at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:12,2026-12-17T04:15:52.146000+00:00,2026-12-17T04:15:52.614000+00:00,0.468,144977065,0
+273,Paso 21 · RF-17 carga completa y verificación de Cassandra,collect at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:12,2026-12-17T04:15:52.623000+00:00,2026-12-17T04:15:52.632000+00:00,0.009,0,0
+274,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:15:52.646000+00:00,2026-12-17T04:15:52.682000+00:00,0.036,7549905,0
+275,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:15:52.686000+00:00,2026-12-17T04:15:52.688000+00:00,0.002,0,0
+276,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:15:52.735000+00:00,2026-12-17T04:16:26.521000+00:00,33.786,7549905,0
+277,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:16:26.580000+00:00,2026-12-17T04:16:26.590000+00:00,0.01,0,0
+278,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:16:26.603000+00:00,2026-12-17T04:16:26.633000+00:00,0.03,323675,0
+279,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:16:26.638000+00:00,2026-12-17T04:16:26.641000+00:00,0.003,0,0
+280,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:16:26.674000+00:00,2026-12-17T04:16:26.677000+00:00,0.003,0,0
+281,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:16:26.690000+00:00,2026-12-17T04:16:46.553000+00:00,19.863,323675,0
+282,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:16:46.611000+00:00,2026-12-17T04:16:46.656000+00:00,0.045,6347292,0
+283,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:16:46.665000+00:00,2026-12-17T04:16:46.673000+00:00,0.008,0,0
+284,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:16:46.709000+00:00,2026-12-17T04:17:17.021000+00:00,30.312,6347292,0
+285,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:17:17.078000+00:00,2026-12-17T04:17:17.087000+00:00,0.009,0,0
+286,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:17:17.106000+00:00,2026-12-17T04:17:17.129000+00:00,0.023,217408,0
+287,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:17:17.137000+00:00,2026-12-17T04:17:17.140000+00:00,0.003,0,0
+288,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:17:17.178000+00:00,2026-12-17T04:17:17.182000+00:00,0.004,0,0
+289,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:17:17.203000+00:00,2026-12-17T04:17:32.946000+00:00,15.743,217408,0
+290,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:17:33.010000+00:00,2026-12-17T04:17:33.052000+00:00,0.042,3759830,0
+291,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:17:33.059000+00:00,2026-12-17T04:17:33.065000+00:00,0.006,0,0
+292,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:17:33.113000+00:00,2026-12-17T04:17:54.252000+00:00,21.139,3759830,0
+293,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:17:54.307000+00:00,2026-12-17T04:17:54.319000+00:00,0.012,0,0
+294,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:17:54.337000+00:00,2026-12-17T04:17:54.365000+00:00,0.028,141846,0
+295,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:17:54.371000+00:00,2026-12-17T04:17:54.380000+00:00,0.009,0,0
+296,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:17:54.433000+00:00,2026-12-17T04:17:54.437000+00:00,0.004,0,0
+297,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:17:54.470000+00:00,2026-12-17T04:18:07.621000+00:00,13.151,141846,0
+298,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:07.770000+00:00,2026-12-17T04:18:07.853000+00:00,0.083,3003565,0
+299,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:07.925000+00:00,2026-12-17T04:18:08.207000+00:00,0.282,0,0
+300,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:18:08.483000+00:00,2026-12-17T04:18:26.693000+00:00,18.21,3003565,0
+301,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:18:26.760000+00:00,2026-12-17T04:18:26.772000+00:00,0.012,0,0
+302,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:26.803000+00:00,2026-12-17T04:18:26.826000+00:00,0.023,109394,0
+303,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:26.835000+00:00,2026-12-17T04:18:26.841000+00:00,0.006,0,0
+304,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:18:26.919000+00:00,2026-12-17T04:18:26.933000+00:00,0.014,0,0
+305,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:18:26.974000+00:00,2026-12-17T04:18:37.501000+00:00,10.527,109394,0
+306,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:37.669000+00:00,2026-12-17T04:18:37.831000+00:00,0.162,3929357,0
+307,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:37.844000+00:00,2026-12-17T04:18:37.856000+00:00,0.012,0,0
+308,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:18:37.934000+00:00,2026-12-17T04:18:55.554000+00:00,17.62,3929357,0
+309,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:18:55.616000+00:00,2026-12-17T04:18:55.625000+00:00,0.009,0,0
+310,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:55.650000+00:00,2026-12-17T04:18:55.668000+00:00,0.018,106133,0
+311,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:18:55.676000+00:00,2026-12-17T04:18:55.680000+00:00,0.004,0,0
+312,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:18:55.723000+00:00,2026-12-17T04:18:55.730000+00:00,0.007,0,0
+313,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:18:55.751000+00:00,2026-12-17T04:19:03.467000+00:00,7.716,106133,0
+314,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:19:03.497000+00:00,2026-12-17T04:19:03.527000+00:00,0.03,3286615,0
+315,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:19:03.532000+00:00,2026-12-17T04:19:03.536000+00:00,0.004,0,0
+316,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:19:03.566000+00:00,2026-12-17T04:19:24.183000+00:00,20.617,3286615,0
+317,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:19:24.321000+00:00,2026-12-17T04:19:24.345000+00:00,0.024,0,0
+318,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:19:24.374000+00:00,2026-12-17T04:19:24.409000+00:00,0.035,131389,0
+319,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:19:24.436000+00:00,2026-12-17T04:19:24.448000+00:00,0.012,0,0
+320,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:19:24.524000+00:00,2026-12-17T04:19:24.537000+00:00,0.013,0,0
+321,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:19:24.573000+00:00,2026-12-17T04:19:36.317000+00:00,11.744,131389,0
+322,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:19:36.390000+00:00,2026-12-17T04:19:36.446000+00:00,0.056,4925886,0
+323,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:19:36.457000+00:00,2026-12-17T04:19:36.467000+00:00,0.01,0,0
+324,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:19:36.548000+00:00,2026-12-17T04:20:00.357000+00:00,23.809,4925886,0
+325,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:20:00.412000+00:00,2026-12-17T04:20:00.423000+00:00,0.011,0,0
+326,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:20:00.442000+00:00,2026-12-17T04:20:00.461000+00:00,0.019,150990,0
+327,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:20:00.466000+00:00,2026-12-17T04:20:00.474000+00:00,0.008,0,0
+328,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:20:00.514000+00:00,2026-12-17T04:20:00.522000+00:00,0.008,0,0
+329,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:20:00.542000+00:00,2026-12-17T04:20:12.241000+00:00,11.699,150990,0
+330,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:20:12.291000+00:00,2026-12-17T04:20:12.361000+00:00,0.07,8154776,0
+331,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:20:12.366000+00:00,2026-12-17T04:20:12.373000+00:00,0.007,0,0
+332,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:20:12.417000+00:00,2026-12-17T04:21:05.919000+00:00,53.502,8154776,0
+333,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:21:05.983000+00:00,2026-12-17T04:21:05.998000+00:00,0.015,0,0
+334,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:06.018000+00:00,2026-12-17T04:21:06.050000+00:00,0.032,324117,0
+335,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:06.055000+00:00,2026-12-17T04:21:06.061000+00:00,0.006,0,0
+336,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:21:06.105000+00:00,2026-12-17T04:21:06.110000+00:00,0.005,0,0
+337,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:21:06.132000+00:00,2026-12-17T04:21:30.549000+00:00,24.417,324117,0
+338,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:30.612000+00:00,2026-12-17T04:21:30.647000+00:00,0.035,1453509,0
+339,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:30.653000+00:00,2026-12-17T04:21:30.658000+00:00,0.005,0,0
+340,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:21:30.712000+00:00,2026-12-17T04:21:37.850000+00:00,7.138,1453509,0
+341,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:21:37.929000+00:00,2026-12-17T04:21:37.944000+00:00,0.015,0,0
+342,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:37.974000+00:00,2026-12-17T04:21:37.998000+00:00,0.024,44560,0
+343,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:38.006000+00:00,2026-12-17T04:21:38.017000+00:00,0.011,0,0
+344,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:21:38.114000+00:00,2026-12-17T04:21:38.126000+00:00,0.012,0,0
+345,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:21:38.150000+00:00,2026-12-17T04:21:42.051000+00:00,3.901,44560,0
+346,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:42.070000+00:00,2026-12-17T04:21:42.104000+00:00,0.034,3269006,0
+347,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:21:42.109000+00:00,2026-12-17T04:21:42.118000+00:00,0.009,0,0
+348,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:21:42.153000+00:00,2026-12-17T04:22:01.427000+00:00,19.274,3269006,0
+349,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:22:01.499000+00:00,2026-12-17T04:22:01.511000+00:00,0.012,0,0
+350,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:01.543000+00:00,2026-12-17T04:22:01.563000+00:00,0.02,119899,0
+351,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:01.570000+00:00,2026-12-17T04:22:01.577000+00:00,0.007,0,0
+352,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:22:01.635000+00:00,2026-12-17T04:22:01.644000+00:00,0.009,0,0
+353,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:22:01.700000+00:00,2026-12-17T04:22:15.871000+00:00,14.171,119899,0
+354,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:15.960000+00:00,2026-12-17T04:22:16.007000+00:00,0.047,3852192,0
+355,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:16.013000+00:00,2026-12-17T04:22:16.017000+00:00,0.004,0,0
+356,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:22:16.079000+00:00,2026-12-17T04:22:40.156000+00:00,24.077,3852192,0
+357,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:22:40.216000+00:00,2026-12-17T04:22:40.228000+00:00,0.012,0,0
+358,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:40.265000+00:00,2026-12-17T04:22:40.291000+00:00,0.026,162036,0
+359,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:40.297000+00:00,2026-12-17T04:22:40.306000+00:00,0.009,0,0
+360,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:22:40.351000+00:00,2026-12-17T04:22:40.361000+00:00,0.01,0,0
+361,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:22:40.403000+00:00,2026-12-17T04:22:52.249000+00:00,11.846,162036,0
+362,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:52.311000+00:00,2026-12-17T04:22:52.356000+00:00,0.045,4574580,0
+363,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:22:52.365000+00:00,2026-12-17T04:22:52.371000+00:00,0.006,0,0
+364,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:22:52.417000+00:00,2026-12-17T04:23:11.018000+00:00,18.601,4574580,0
+365,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:23:11.071000+00:00,2026-12-17T04:23:11.084000+00:00,0.013,0,0
+366,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:11.105000+00:00,2026-12-17T04:23:11.123000+00:00,0.018,135055,0
+367,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:11.128000+00:00,2026-12-17T04:23:11.134000+00:00,0.006,0,0
+368,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:23:11.170000+00:00,2026-12-17T04:23:11.181000+00:00,0.011,0,0
+369,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:23:11.220000+00:00,2026-12-17T04:23:22.762000+00:00,11.542,135055,0
+370,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:22.821000+00:00,2026-12-17T04:23:22.866000+00:00,0.045,3013463,0
+371,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:22.872000+00:00,2026-12-17T04:23:22.877000+00:00,0.005,0,0
+372,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:23:22.924000+00:00,2026-12-17T04:23:38.093000+00:00,15.169,3013463,0
+373,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:23:38.146000+00:00,2026-12-17T04:23:38.154000+00:00,0.008,0,0
+374,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:38.189000+00:00,2026-12-17T04:23:38.209000+00:00,0.02,101585,0
+375,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:38.216000+00:00,2026-12-17T04:23:38.221000+00:00,0.005,0,0
+376,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:23:38.265000+00:00,2026-12-17T04:23:38.269000+00:00,0.004,0,0
+377,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:23:38.307000+00:00,2026-12-17T04:23:47.210000+00:00,8.903,101585,0
+378,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:47.270000+00:00,2026-12-17T04:23:47.314000+00:00,0.044,4930041,0
+379,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:23:47.320000+00:00,2026-12-17T04:23:47.329000+00:00,0.009,0,0
+380,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:23:47.363000+00:00,2026-12-17T04:24:17.391000+00:00,30.028,4930041,0
+381,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:24:17.446000+00:00,2026-12-17T04:24:17.453000+00:00,0.007,0,0
+382,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:24:17.475000+00:00,2026-12-17T04:24:17.495000+00:00,0.02,162908,0
+383,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:24:17.501000+00:00,2026-12-17T04:24:17.507000+00:00,0.006,0,0
+384,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:24:17.539000+00:00,2026-12-17T04:24:17.545000+00:00,0.006,0,0
+385,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:24:17.573000+00:00,2026-12-17T04:24:30.312000+00:00,12.739,162908,0
+386,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:24:30.386000+00:00,2026-12-17T04:24:30.429000+00:00,0.043,1765196,0
+387,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:24:30.440000+00:00,2026-12-17T04:24:30.446000+00:00,0.006,0,0
+388,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:24:30.489000+00:00,2026-12-17T04:24:49.155000+00:00,18.666,1765196,0
+389,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:24:49.207000+00:00,2026-12-17T04:24:49.215000+00:00,0.008,0,0
+390,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:24:49.243000+00:00,2026-12-17T04:24:49.260000+00:00,0.017,73380,0
+391,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:24:49.267000+00:00,2026-12-17T04:24:49.272000+00:00,0.005,0,0
+392,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:24:49.317000+00:00,2026-12-17T04:24:49.325000+00:00,0.008,0,0
+393,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:24:49.360000+00:00,2026-12-17T04:25:00.300000+00:00,10.94,73380,0
+394,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:25:00.390000+00:00,2026-12-17T04:25:00.493000+00:00,0.103,6861206,0
+395,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:25:00.503000+00:00,2026-12-17T04:25:00.512000+00:00,0.009,0,0
+396,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:25:00.649000+00:00,2026-12-17T04:25:50.362000+00:00,49.713,6861206,0
+397,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:25:50.575000+00:00,2026-12-17T04:25:50.649000+00:00,0.074,0,0
+398,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:25:50.720000+00:00,2026-12-17T04:25:50.779000+00:00,0.059,279910,0
+399,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:25:50.792000+00:00,2026-12-17T04:25:50.803000+00:00,0.011,0,0
+400,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:25:50.995000+00:00,2026-12-17T04:25:51.013000+00:00,0.018,0,0
+401,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:25:51.067000+00:00,2026-12-17T04:26:23.232000+00:00,32.165,279910,0
+402,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:26:23.327000+00:00,2026-12-17T04:26:23.376000+00:00,0.049,2779299,0
+403,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:26:23.398000+00:00,2026-12-17T04:26:23.414000+00:00,0.016,0,0
+404,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:26:23.487000+00:00,2026-12-17T04:26:39.914000+00:00,16.427,2779299,0
+405,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:26:39.992000+00:00,2026-12-17T04:26:40.004000+00:00,0.012,0,0
+406,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:26:40.034000+00:00,2026-12-17T04:26:40.064000+00:00,0.03,99225,0
+407,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:26:40.071000+00:00,2026-12-17T04:26:40.081000+00:00,0.01,0,0
+408,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:26:40.128000+00:00,2026-12-17T04:26:40.135000+00:00,0.007,0,0
+409,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:26:40.221000+00:00,2026-12-17T04:26:50.950000+00:00,10.729,99225,0
+410,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:26:50.979000+00:00,2026-12-17T04:26:51.006000+00:00,0.027,4192441,0
+411,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:26:51.011000+00:00,2026-12-17T04:26:51.017000+00:00,0.006,0,0
+412,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:26:51.042000+00:00,2026-12-17T04:27:08.654000+00:00,17.612,4192441,0
+413,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:27:08.676000+00:00,2026-12-17T04:27:08.682000+00:00,0.006,0,0
+414,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:27:08.702000+00:00,2026-12-17T04:27:08.721000+00:00,0.019,146544,0
+415,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:27:08.733000+00:00,2026-12-17T04:27:08.739000+00:00,0.006,0,0
+416,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:27:08.762000+00:00,2026-12-17T04:27:08.764000+00:00,0.002,0,0
+417,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:27:08.775000+00:00,2026-12-17T04:27:19.525000+00:00,10.75,146544,0
+418,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:27:19.548000+00:00,2026-12-17T04:27:19.629000+00:00,0.081,13197002,0
+419,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:27:19.633000+00:00,2026-12-17T04:27:19.637000+00:00,0.004,0,0
+420,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:27:19.672000+00:00,2026-12-17T04:28:24.126000+00:00,64.454,13197002,0
+421,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:28:24.160000+00:00,2026-12-17T04:28:24.179000+00:00,0.019,0,0
+422,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:28:24.200000+00:00,2026-12-17T04:28:24.233000+00:00,0.033,445565,0
+423,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:28:24.238000+00:00,2026-12-17T04:28:24.246000+00:00,0.008,0,0
+424,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:28:24.279000+00:00,2026-12-17T04:28:24.282000+00:00,0.003,0,0
+425,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:28:24.294000+00:00,2026-12-17T04:28:55.758000+00:00,31.464,445565,0
+426,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:28:55.788000+00:00,2026-12-17T04:28:55.808000+00:00,0.02,799925,0
+427,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:28:55.813000+00:00,2026-12-17T04:28:55.817000+00:00,0.004,0,0
+428,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:28:55.850000+00:00,2026-12-17T04:28:59.863000+00:00,4.013,799925,0
+429,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:28:59.877000+00:00,2026-12-17T04:28:59.879000+00:00,0.002,0,0
+430,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:28:59.890000+00:00,2026-12-17T04:28:59.897000+00:00,0.007,29476,0
+431,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:28:59.901000+00:00,2026-12-17T04:28:59.903000+00:00,0.002,0,0
+432,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:28:59.921000+00:00,2026-12-17T04:28:59.924000+00:00,0.003,0,0
+433,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:28:59.934000+00:00,2026-12-17T04:29:01.986000+00:00,2.052,29476,0
+434,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:02.006000+00:00,2026-12-17T04:29:02.019000+00:00,0.013,1176957,0
+435,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:02.025000+00:00,2026-12-17T04:29:02.028000+00:00,0.003,0,0
+436,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:29:02.062000+00:00,2026-12-17T04:29:08.287000+00:00,6.225,1176957,0
+437,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:29:08.309000+00:00,2026-12-17T04:29:08.315000+00:00,0.006,0,0
+438,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:08.333000+00:00,2026-12-17T04:29:08.351000+00:00,0.018,43885,0
+439,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:08.357000+00:00,2026-12-17T04:29:08.360000+00:00,0.003,0,0
+440,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:29:08.390000+00:00,2026-12-17T04:29:08.393000+00:00,0.003,0,0
+441,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:29:08.417000+00:00,2026-12-17T04:29:13.236000+00:00,4.819,43885,0
+442,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:13.256000+00:00,2026-12-17T04:29:13.270000+00:00,0.014,1229395,0
+443,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:13.274000+00:00,2026-12-17T04:29:13.277000+00:00,0.003,0,0
+444,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:29:13.304000+00:00,2026-12-17T04:29:20.515000+00:00,7.211,1229395,0
+445,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:29:20.539000+00:00,2026-12-17T04:29:20.543000+00:00,0.004,0,0
+446,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:20.572000+00:00,2026-12-17T04:29:20.584000+00:00,0.012,46560,0
+447,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:20.589000+00:00,2026-12-17T04:29:20.593000+00:00,0.004,0,0
+448,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:29:20.623000+00:00,2026-12-17T04:29:20.626000+00:00,0.003,0,0
+449,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:29:20.640000+00:00,2026-12-17T04:29:24.616000+00:00,3.976,46560,0
+450,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:24.644000+00:00,2026-12-17T04:29:24.669000+00:00,0.025,2470442,0
+451,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:24.675000+00:00,2026-12-17T04:29:24.679000+00:00,0.004,0,0
+452,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:29:24.712000+00:00,2026-12-17T04:29:51.228000+00:00,26.516,2470442,0
+453,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:29:51.254000+00:00,2026-12-17T04:29:51.259000+00:00,0.005,0,0
+454,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:51.274000+00:00,2026-12-17T04:29:51.289000+00:00,0.015,92541,0
+455,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:29:51.294000+00:00,2026-12-17T04:29:51.297000+00:00,0.003,0,0
+456,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:29:51.326000+00:00,2026-12-17T04:29:51.333000+00:00,0.007,0,0
+457,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:29:51.352000+00:00,2026-12-17T04:30:01.033000+00:00,9.681000000000001,92541,0
+458,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:01.085000+00:00,2026-12-17T04:30:01.108000+00:00,0.023,139982,0
+459,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:01.117000+00:00,2026-12-17T04:30:01.124000+00:00,0.007,0,0
+460,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:01.193000+00:00,2026-12-17T04:30:02.852000+00:00,1.659,139982,0
+461,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:02.879000+00:00,2026-12-17T04:30:02.887000+00:00,0.008,0,0
+462,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:02.906000+00:00,2026-12-17T04:30:02.915000+00:00,0.009,5613,0
+463,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:02.921000+00:00,2026-12-17T04:30:02.926000+00:00,0.005,0,0
+464,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:02.975000+00:00,2026-12-17T04:30:02.987000+00:00,0.012,0,0
+465,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:03.291000+00:00,2026-12-17T04:30:04.094000+00:00,0.803,5613,0
+466,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:04.122000+00:00,2026-12-17T04:30:04.166000+00:00,0.044,3019727,0
+467,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:04.173000+00:00,2026-12-17T04:30:04.178000+00:00,0.005,0,0
+468,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:04.216000+00:00,2026-12-17T04:30:29.070000+00:00,24.854,3019727,0
+469,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:29.101000+00:00,2026-12-17T04:30:29.110000+00:00,0.009,0,0
+470,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:29.142000+00:00,2026-12-17T04:30:29.157000+00:00,0.015,124654,0
+471,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:29.162000+00:00,2026-12-17T04:30:29.165000+00:00,0.003,0,0
+472,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:29.205000+00:00,2026-12-17T04:30:29.208000+00:00,0.003,0,0
+473,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:29.221000+00:00,2026-12-17T04:30:46.477000+00:00,17.256,124654,0
+474,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:46.538000+00:00,2026-12-17T04:30:46.573000+00:00,0.035,261521,0
+475,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:46.583000+00:00,2026-12-17T04:30:46.591000+00:00,0.008,0,0
+476,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:46.656000+00:00,2026-12-17T04:30:49.323000+00:00,2.667,261521,0
+477,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:49.359000+00:00,2026-12-17T04:30:49.369000+00:00,0.01,0,0
+478,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:49.401000+00:00,2026-12-17T04:30:49.418000+00:00,0.017,10215,0
+479,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:49.429000+00:00,2026-12-17T04:30:49.434000+00:00,0.005,0,0
+480,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:49.481000+00:00,2026-12-17T04:30:49.491000+00:00,0.01,0,0
+481,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:49.525000+00:00,2026-12-17T04:30:50.630000+00:00,1.105,10215,0
+482,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:50.659000+00:00,2026-12-17T04:30:50.672000+00:00,0.013,191296,0
+483,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:50.679000+00:00,2026-12-17T04:30:50.682000+00:00,0.003,0,0
+484,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:50.713000+00:00,2026-12-17T04:30:52.243000+00:00,1.53,191296,0
+485,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:52.262000+00:00,2026-12-17T04:30:52.265000+00:00,0.003,0,0
+486,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:52.281000+00:00,2026-12-17T04:30:52.289000+00:00,0.008,8467,0
+487,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:52.303000+00:00,2026-12-17T04:30:52.307000+00:00,0.004,0,0
+488,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:52.334000+00:00,2026-12-17T04:30:52.336000+00:00,0.002,0,0
+489,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:52.350000+00:00,2026-12-17T04:30:53.150000+00:00,0.8,8467,0
+490,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:53.196000+00:00,2026-12-17T04:30:53.212000+00:00,0.016,212975,0
+491,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:53.220000+00:00,2026-12-17T04:30:53.225000+00:00,0.005,0,0
+492,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:53.263000+00:00,2026-12-17T04:30:55.477000+00:00,2.214,212975,0
+493,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:55.512000+00:00,2026-12-17T04:30:55.519000+00:00,0.007,0,0
+494,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:55.538000+00:00,2026-12-17T04:30:55.561000+00:00,0.023,9185,0
+495,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:55.568000+00:00,2026-12-17T04:30:55.574000+00:00,0.006,0,0
+496,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:30:55.617000+00:00,2026-12-17T04:30:55.620000+00:00,0.003,0,0
+497,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:55.646000+00:00,2026-12-17T04:30:56.437000+00:00,0.791,9185,0
+498,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:56.454000+00:00,2026-12-17T04:30:56.469000+00:00,0.015,962973,0
+499,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:30:56.474000+00:00,2026-12-17T04:30:56.477000+00:00,0.003,0,0
+500,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:30:56.502000+00:00,2026-12-17T04:31:01.239000+00:00,4.737,962973,0
+501,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:01.254000+00:00,2026-12-17T04:31:01.256000+00:00,0.002,0,0
+502,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:01.271000+00:00,2026-12-17T04:31:01.286000+00:00,0.015,30516,0
+503,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:01.290000+00:00,2026-12-17T04:31:01.294000+00:00,0.004,0,0
+504,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:01.320000+00:00,2026-12-17T04:31:01.324000+00:00,0.004,0,0
+505,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:31:01.337000+00:00,2026-12-17T04:31:03.726000+00:00,2.3890000000000002,30516,0
+506,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:03.746000+00:00,2026-12-17T04:31:03.757000+00:00,0.011,104030,0
+507,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:03.762000+00:00,2026-12-17T04:31:03.765000+00:00,0.003,0,0
+508,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:31:03.797000+00:00,2026-12-17T04:31:04.478000+00:00,0.681,104030,0
+509,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:04.500000+00:00,2026-12-17T04:31:04.503000+00:00,0.003,0,0
+510,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:04.524000+00:00,2026-12-17T04:31:04.530000+00:00,0.006,3802,0
+511,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:04.536000+00:00,2026-12-17T04:31:04.539000+00:00,0.003,0,0
+512,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:04.566000+00:00,2026-12-17T04:31:04.570000+00:00,0.004,0,0
+513,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:31:04.589000+00:00,2026-12-17T04:31:04.947000+00:00,0.358,3802,0
+514,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:04.971000+00:00,2026-12-17T04:31:04.986000+00:00,0.015,232147,0
+515,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:04.992000+00:00,2026-12-17T04:31:04.997000+00:00,0.005,0,0
+516,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:31:05.037000+00:00,2026-12-17T04:31:06.552000+00:00,1.5150000000000001,232147,0
+517,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:06.576000+00:00,2026-12-17T04:31:06.579000+00:00,0.003,0,0
+518,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:06.599000+00:00,2026-12-17T04:31:06.610000+00:00,0.011,8464,0
+519,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:06.617000+00:00,2026-12-17T04:31:06.621000+00:00,0.004,0,0
+520,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:06.650000+00:00,2026-12-17T04:31:06.656000+00:00,0.006,0,0
+521,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:31:06.675000+00:00,2026-12-17T04:31:07.418000+00:00,0.743,8464,0
+522,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:07.435000+00:00,2026-12-17T04:31:07.457000+00:00,0.022,3764357,0
+523,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:07.462000+00:00,2026-12-17T04:31:07.466000+00:00,0.004,0,0
+524,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:31:07.494000+00:00,2026-12-17T04:31:21.173000+00:00,13.679,3764357,0
+525,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:21.231000+00:00,2026-12-17T04:31:21.247000+00:00,0.016,72467,0
+526,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:21.252000+00:00,2026-12-17T04:31:21.257000+00:00,0.005,0,0
+527,Paso 21 · RF-17 carga completa y verificación de Cassandra,save at <unknown>:0,2026-12-17T04:31:21.304000+00:00,2026-12-17T04:31:27.338000+00:00,6.034,72467,0
+528,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:27.465000+00:00,2026-12-17T04:31:27.469000+00:00,0.004,0,0
+529,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:27.466000+00:00,2026-12-17T04:31:27.470000+00:00,0.004,0,0
+530,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:27.471000+00:00,2026-12-17T04:31:35.458000+00:00,7.987,21785531,0
+531,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:35.477000+00:00,2026-12-17T04:31:35.851000+00:00,0.374,0,0
+532,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:35.859000+00:00,2026-12-17T04:31:35.865000+00:00,0.006,0,0
+533,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:36.042000+00:00,2026-12-17T04:31:39.261000+00:00,3.219,1668296,0
+534,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:39.301000+00:00,2026-12-17T04:31:39.321000+00:00,0.02,0,0
+535,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:39.389000+00:00,2026-12-17T04:31:39.397000+00:00,0.008,0,0
+536,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:39.395000+00:00,2026-12-17T04:31:49.077000+00:00,9.682,21785531,0
+537,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:49.102000+00:00,2026-12-17T04:31:50.820000+00:00,1.718,0,0
+538,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:50.836000+00:00,2026-12-17T04:31:51.372000+00:00,0.536,0,0
+539,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:51.387000+00:00,2026-12-17T04:31:51.396000+00:00,0.009,0,0
+540,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:51.439000+00:00,2026-12-17T04:31:51.723000+00:00,0.284,0,0
+541,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:51.755000+00:00,2026-12-17T04:31:51.790000+00:00,0.035,43173,0
+542,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:51.805000+00:00,2026-12-17T04:31:51.819000+00:00,0.014,0,0
+543,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:51.888000+00:00,2026-12-17T04:31:52.009000+00:00,0.121,43077,0
+544,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:52.023000+00:00,2026-12-17T04:31:52.034000+00:00,0.011,0,0
+545,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:31:52.063000+00:00,2026-12-17T04:31:52.195000+00:00,0.132,0,0
+546,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:52.236000+00:00,2026-12-17T04:31:52.344000+00:00,0.108,43173,0
+547,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:52.361000+00:00,2026-12-17T04:31:52.433000+00:00,0.072,0,0
+548,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:52.443000+00:00,2026-12-17T04:31:52.450000+00:00,0.007,0,0
+549,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:52.498000+00:00,2026-12-17T04:31:52.704000+00:00,0.206,0,0
+550,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:52.716000+00:00,2026-12-17T04:31:52.721000+00:00,0.005,0,0
+551,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:52.779000+00:00,2026-12-17T04:31:52.916000+00:00,0.137,5280,0
+552,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:52.929000+00:00,2026-12-17T04:31:52.942000+00:00,0.013,0,0
+553,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:52.983000+00:00,2026-12-17T04:31:53.170000+00:00,0.187,0,0
+554,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:53.190000+00:00,2026-12-17T04:31:53.221000+00:00,0.031,0,0
+555,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:53.228000+00:00,2026-12-17T04:31:53.234000+00:00,0.006,0,0
+556,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:53.258000+00:00,2026-12-17T04:31:53.470000+00:00,0.212,0,0
+557,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:53.480000+00:00,2026-12-17T04:31:53.488000+00:00,0.008,0,0
+558,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:53.526000+00:00,2026-12-17T04:31:53.720000+00:00,0.194,109945,0
+559,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:53.728000+00:00,2026-12-17T04:31:53.734000+00:00,0.006,0,0
+560,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:53.761000+00:00,2026-12-17T04:31:54.063000+00:00,0.302,0,0
+561,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:54.073000+00:00,2026-12-17T04:31:54.160000+00:00,0.087,0,0
+562,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:31:54.169000+00:00,2026-12-17T04:31:54.174000+00:00,0.005,0,0
+563,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:54.249000+00:00,2026-12-17T04:31:54.867000+00:00,0.618,144977065,0
+564,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:31:54.875000+00:00,2026-12-17T04:31:54.882000+00:00,0.007,0,0
+565,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:31:54.984000+00:00,2026-12-17T04:32:11.644000+00:00,16.66,10207186,0
+566,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:32:11.688000+00:00,2026-12-17T04:32:11.720000+00:00,0.032,0,0
+567,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:32:11.846000+00:00,2026-12-17T04:32:24.247000+00:00,12.401,144977065,0
+568,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:32:24.282000+00:00,2026-12-17T04:32:29.909000+00:00,5.627,0,0
+569,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:32:29.974000+00:00,2026-12-17T04:32:29.996000+00:00,0.022,0,0
+570,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:32:30.122000+00:00,2026-12-17T04:32:30.130000+00:00,0.008,0,0
+571,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:32:30.154000+00:00,2026-12-17T04:32:30.683000+00:00,0.529,5200764,0
+572,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:39,2026-12-17T04:32:30.690000+00:00,2026-12-17T04:32:30.695000+00:00,0.005,0,0
+573,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:32:30.776000+00:00,2026-12-17T04:32:39.443000+00:00,8.667,5200764,0
+574,Paso 21 · RF-17 carga completa y verificación de Cassandra,first at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:40,2026-12-17T04:32:39.464000+00:00,2026-12-17T04:32:39.482000+00:00,0.018,0,0
+575,Paso 21 · RF-17 carga completa y verificación de Cassandra,$anonfun$withThreadLocalCaptured$1 at FutureTask.java:264,2026-12-17T04:32:39.527000+00:00,2026-12-17T04:32:39.537000+00:00,0.01,0,0
+576,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:32:39.590000+00:00,2026-12-17T04:32:49.492000+00:00,9.902,5200764,0
+577,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:32:49.507000+00:00,2026-12-17T04:32:51.863000+00:00,2.356,0,0
+578,Paso 21 · RF-17 carga completa y verificación de Cassandra,count at <unknown>:0,2026-12-17T04:32:51.878000+00:00,2026-12-17T04:32:51.894000+00:00,0.016,0,0
+579,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:32:52.382000+00:00,2026-12-17T04:32:52.389000+00:00,0.007,0,0
+580,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:32:52.379000+00:00,2026-12-17T04:32:52.385000+00:00,0.006,0,0
+581,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:32:52.401000+00:00,2026-12-17T04:33:01.105000+00:00,8.704,21785531,0
+582,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:32:52.420000+00:00,2026-12-17T04:32:55.902000+00:00,3.482,21785531,0
+583,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:32:55.980000+00:00,2026-12-17T04:32:56.152000+00:00,0.172,0,0
+584,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:33:01.117000+00:00,2026-12-17T04:33:01.630000+00:00,0.513,0,0
+585,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:33:02.485000+00:00,2026-12-17T04:33:05.342000+00:00,2.857,144977065,0
+586,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:33:05.365000+00:00,2026-12-17T04:33:05.399000+00:00,0.034,0,0
+587,Paso 21 · RF-17 carga completa y verificación de Cassandra,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/2896464283.py:61,2026-12-17T04:33:05.424000+00:00,2026-12-17T04:33:10.154000+00:00,4.73,144977065,0
+588,Paso 24 · H2 prueba de Page y bootstrap,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/1035826205.py:13,2026-12-17T04:35:35.259000+00:00,2026-12-17T04:35:35.304000+00:00,0.045,43173,0
+589,Paso 24 · H2 prueba de Page y bootstrap,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/1035826205.py:13,2026-12-17T04:35:35.263000+00:00,2026-12-17T04:35:35.475000+00:00,0.212,375314,0
+590,Paso 24 · H2 prueba de Page y bootstrap,toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/1035826205.py:13,2026-12-17T04:35:35.487000+00:00,2026-12-17T04:35:35.603000+00:00,0.116,0,0
+591,"Paso 25 · H1 bootstrap, zonas y control de P2",toPandas at /var/folders/bv/hf85_zp55q1g6zv69_qdp7vm0000gn/T/ipykernel_88836/1473638485.py:40,2026-12-17T04:35:39.487000+00:00,2026-12-17T04:35:39.501000+00:00,0.014,43173,0

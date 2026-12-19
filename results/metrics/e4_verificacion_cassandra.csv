@@ -1,0 +1,9 @@
+tabla,filas_gold,llaves_gold,filas_cassandra,suma_gold,suma_cassandra,igual,prueba,consulta,respuestas,filas_comparadas,respuestas_distintas,fecha
+votos_opcion_municipio,1668296.0,1668296.0,1668296.0,65670415.0,65670415.0,True,tabla completa,,,,,2026-12-17T04:33:10+00:00
+correcciones_depto,43077.0,43077.0,43077.0,1981.45981603885,1981.4598160388566,True,tabla completa,,,,,2026-12-17T04:33:10+00:00
+afinidad_lista,5280.0,5280.0,5280.0,34.93967461165944,34.939674611659385,True,tabla completa,,,,,2026-12-17T04:33:10+00:00
+desvios_candidato_depto,109945.0,109945.0,109945.0,18437.77652639722,18437.77652639904,True,tabla completa,,,,,2026-12-17T04:33:10+00:00
+resultados_mesa_puesto,10207186.0,10207186.0,10207186.0,41790089.0,41790089.0,True,tabla completa,,,,,2026-12-17T04:33:10+00:00
+votos_opcion_mesa,5200764.0,5200764.0,5200764.0,20770296.0,20770296.0,True,tabla completa,,,,,2026-12-17T04:33:10+00:00
+,,,,,,,muestra,Q1 votos de una opción por municipio,100.0,15796.0,0.0,2026-12-17T04:33:10+00:00
+,,,,,,,muestra,"Resultados de un puesto, mesa por mesa",100.0,64320.0,0.0,2026-12-17T04:33:10+00:00

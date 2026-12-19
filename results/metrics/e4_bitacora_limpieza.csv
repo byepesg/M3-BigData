@@ -12,3 +12,11 @@ paso,problema,criterio,tratamiento,filas_afectadas,votos_afectados
 10,Participación extrema,"Participación fuera de [Q1 − 3·IQR, Q3 + 3·IQR] por grupo, sin consulados",Solo se marcan (atipico_extremo),0,0
 11,Puestos no comparables entre elecciones,Criterios 1 a 5 (Entrega 3 + marcas de esta sección),Se marcan (apto_p1); P1 usa solo los aptos,4444,0
 12,Cambio atípico entre conteos,"Magnitud del cambio de la mesa > Q3 + 1,5·IQR de las mesas que cambian, por corporación",Solo se marcan (cambio_atipico): son el objeto de P2,18180,0
+17,Carga en MongoDB,Un documento por puesto (modelo de la Entrega 1),Colección puestos reemplazada e indexada,14439,0
+18,Carga en Cassandra,Una tabla por consulta (esquema.cql de la Entrega 2),"Seis tablas cargadas; las de mesa, por departamento",6095228,0
+21,Verificación de Cassandra (RF-17),"Filas, llaves y sumas iguales a gold; respuestas iguales fila por fila",Carga completada (34 departamentos),17234548,0
+22,Búsqueda por nombre (RF-15),Mismo resultado con y sin tildes y mayúsculas,Prueba sobre los índices texto_candidatos y territorio_es,9711,0
+23,Latencia de Q1 (RNF-01),p99 < 100 ms con 50 consultas concurrentes,Medida en procesos aparte con peticiones asíncronas,1000,0
+24,Prueba de H2 (RF-12),"Page dentro del puesto, orden Presidencia < Cámara < Senado","Estadístico, p-valor e intervalos bootstrap en results/metrics/e4_prueba_h2.csv",14292,0
+25,Prueba de H1 (P1),"Afinidad con IC bootstrap, χ² de desvíos por departamento y control de P2",Resultados en results/metrics/e4_prueba_h1_*.csv,9995,0
+26,Tiempos de Spark (RF-13),Cada trabajo de Spark con su duración y registros,benchmarks/e4_preparacion_spark.csv (formato del conector 3),591,0
